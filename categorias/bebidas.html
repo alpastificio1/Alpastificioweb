@@ -100,7 +100,7 @@
 
         <div class="product-header">
 
-            <h3>Sodas Saborizadas</h3>
+            <h3>Sodas Bretaña Saborizadas</h3>
 
             <span class="price">$16.000</span>
 
@@ -300,6 +300,28 @@
 </div>
 
 
+<!-- =================================
+     LIMONADA CEREZADA
+================================== -->
+
+<div class="product product-limonada-cerezada">
+    <img
+        src="../media/fotos platos/limonada-cerezada.jpeg"
+        alt="Limonada Cerezada"
+        class="product-image"
+    >
+    <div class="product-info">
+        <div class="product-header">
+            <h3>Limonada Cerezada</h3>
+            <span class="price">$12.000</span>
+        </div>
+        <p class="product-description">
+            Limonada natural combinada con el dulzor de la cereza, de color vibrante y sabor refrescante. Un equilibrio perfecto entre acidez y notas frutales.
+        </p>
+    </div>
+</div>
+
+
 
 <!-- =================================
      JUGO DE MANGO
@@ -352,7 +374,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-jugo-mango',
-                    '../media/fotos platos/jugo-mango-en-leche.jpeg',
+                    '../media/fotos platos/jugo-mango-en-agua.jpeg',
                     '$12.000',
                     'Pulpa de mango fresco combinado con leche para crear una bebida de textura cremosa y aterciopelada. Su dulzor tropical se integra con la suavidad de la leche en una preparación equilibrada y reconfortante.',
                     this
@@ -386,7 +408,7 @@
 <div class="product product-jugo-mora">
 
     <img
-        src="../media/fotos platos/jugo-mora-en-agua.jpeg"
+        src="../media/fotos platos/jugo-mora-en-leche.jpeg"
         alt="Jugo de Mora"
         class="product-image"
         id="imagen-jugo-mora"
@@ -412,7 +434,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-jugo-mora',
-                    '../media/fotos platos/jugo-mora-en-agua.jpeg',
+                    '../media/fotos platos/jugo-mora-en-leche.jpeg',
                     '$10.000',
                     'Jugo de mora preparado en agua, con un delicado equilibrio entre dulzor y acidez. Su perfil frutal y refrescante ofrece una bebida ligera, aromática y llena de carácter.',
                     this
@@ -463,7 +485,7 @@
 <div class="product product-jugo-fresa">
 
     <img
-        src="../media/fotos platos/jugo-fresa-en-agua.jpeg"
+        src="../media/fotos platos/jugo-fresa-en-leche.jpeg"
         alt="Jugo de Fresa"
         class="product-image"
         id="imagen-jugo-fresa"
@@ -489,7 +511,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-jugo-fresa',
-                    '../media/fotos platos/jugo-fresa-en-agua.jpeg',
+                    '../media/fotos platos/jugo-fresa-en-leche.jpeg',
                     '$10.000',
                     'Pulpa de fresa transformada en un jugo fresco y ligero, con delicadas notas dulces y un agradable carácter frutal. Una opción refrescante que resalta la expresión natural de la fruta.',
                     this
@@ -610,86 +632,55 @@
 
 
 <!-- =================================
-     GASEOSAS
-     COCA-COLA / QUATRO /
-     SODA / CANADA DRY
+     GASEOSAS POSTOBÓN
+     COLOMBIANA / SODA BRETAÑA / CANADA DRY
 ================================== -->
 
 <div class="product product-gaseosas">
-
     <img
-        src="../media/fotos platos/coca-cola.jpeg"
-        alt="Gaseosas"
+        src="../media/fotos platos/gaseosa-colombiana.jpeg"
+        alt="Gaseosas Postobón"
         class="product-image"
         id="imagen-gaseosas"
     >
-
     <div class="product-info">
-
         <div class="product-header">
-
-            <h3>Gaseosas</h3>
-
+            <h3>Gaseosas Postobón</h3>
             <span class="price">$8.000</span>
-
         </div>
 
-
         <div class="product-options">
-
-            <!-- COCA-COLA -->
-
+            <!-- COLOMBIANA -->
             <button
                 type="button"
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-gaseosas',
-                    '../media/fotos platos/coca-cola.jpeg',
+                    '../media/fotos platos/gaseosa-colombiana.jpeg',
                     '$8.000',
-                    'Selección de bebidas gaseosas de Coca-Cola, con opciones para todos los gustos: Quatro, soda, Coca-Cola Zero, Coca-Cola y Canada Dry.',
+                    'Selección de gaseosas Postobón bien frías, disponibles en Colombiana, Soda Bretaña y Canada Dry.',
                     this
                 )"
             >
-                Coca-Cola
+                Colombiana
             </button>
 
-
-            <!-- QUATRO -->
-
+            <!-- SODA BRETAÑA -->
             <button
                 type="button"
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-gaseosas',
-                    '../media/fotos platos/quatro.jpeg',
+                    '../media/fotos platos/soda-bretana.jpeg',
                     '$8.000',
-                    'Selección de bebidas gaseosas de Coca-Cola, con opciones para todos los gustos: Quatro, soda, Coca-Cola Zero, Coca-Cola y Canada Dry.',
+                    'Selección de gaseosas Postobón bien frías, disponibles en Colombiana, Soda Bretaña y Canada Dry.',
                     this
                 )"
             >
-                Quatro
+                Soda Bretaña
             </button>
-
-
-            <!-- SODA -->
-
-            <button
-                type="button"
-                class="option-button"
-                onclick="cambiarImagen(
-                    'imagen-gaseosas',
-                    '../media/fotos platos/soda.jpeg',
-                    '$8.000',
-                    'Selección de bebidas gaseosas de Coca-Cola, con opciones para todos los gustos: Quatro, soda, Coca-Cola Zero, Coca-Cola y Canada Dry.',
-                    this
-                )"
-            >
-                Soda
-            </button>
-
 
             <!-- CANADA DRY -->
-
             <button
                 type="button"
                 class="option-button"
@@ -697,25 +688,112 @@
                     'imagen-gaseosas',
                     '../media/fotos platos/canada-dry.jpeg',
                     '$8.000',
-                    'Selección de bebidas gaseosas de Coca-Cola, con opciones para todos los gustos: Quatro, soda, Coca-Cola Zero, Coca-Cola y Canada Dry.',
+                    'Selección de gaseosas Postobón bien frías, disponibles en Colombiana, Soda Bretaña y Canada Dry.',
                     this
                 )"
             >
                 Canada Dry
             </button>
-
         </div>
 
+        <p class="product-description">
+            Selección de gaseosas Postobón bien frías, disponibles en Colombiana, Soda Bretaña y Canada Dry.
+        </p>
+    </div>
+</div>
+
+
+<!-- =================================
+     GASEOSAS OSCURAS
+================================== -->
+
+<div class="product product-gaseosas-oscuras">
+    <img
+        src="../media/fotos platos/gaseosas-coca-cola.jpeg"
+        alt="Gaseosas Oscuras"
+        class="product-image"
+    >
+    <div class="product-info">
+        <div class="product-header">
+            <h3>Gaseosas Oscuras</h3>
+            <span class="price">$8.000</span>
+        </div>
+        <p class="product-description">
+            Gaseosas oscuras tipo cola, refrescantes y servidas bien frías para acompañar tus platos.
+        </p>
+    </div>
+</div>
+
+
+<!-- =================================
+     TÉ HATSU
+     LILA / BLANCO / AMARILLO
+================================== -->
+
+<div class="product product-te-hatsu">
+    <img
+        src="../media/fotos platos/te-hatsu-lila.jpeg"
+        alt="Té Hatsu"
+        class="product-image"
+        id="imagen-te-hatsu"
+    >
+    <div class="product-info">
+        <div class="product-header">
+            <h3>Té Hatsu</h3>
+            <span class="price">$10.000</span>
+        </div>
+
+        <div class="product-options">
+            <!-- LILA -->
+            <button
+                type="button"
+                class="option-button active"
+                onclick="cambiarImagen(
+                    'imagen-te-hatsu',
+                    '../media/fotos platos/te-hatsu-lila.jpeg',
+                    '$10.000',
+                    'Té Hatsu listo para tomar, ligero y refrescante, disponible en sus variedades lila, blanco y amarillo.',
+                    this
+                )"
+            >
+                Lila
+            </button>
+
+            <!-- BLANCO -->
+            <button
+                type="button"
+                class="option-button"
+                onclick="cambiarImagen(
+                    'imagen-te-hatsu',
+                    '../media/fotos platos/te-hatsu-blanco.jpeg',
+                    '$10.000',
+                    'Té Hatsu listo para tomar, ligero y refrescante, disponible en sus variedades lila, blanco y amarillo.',
+                    this
+                )"
+            >
+                Blanco
+            </button>
+
+            <!-- AMARILLO -->
+            <button
+                type="button"
+                class="option-button"
+                onclick="cambiarImagen(
+                    'imagen-te-hatsu',
+                    '../media/fotos platos/te-hatsu-amarillo.jpeg',
+                    '$10.000',
+                    'Té Hatsu listo para tomar, ligero y refrescante, disponible en sus variedades lila, blanco y amarillo.',
+                    this
+                )"
+            >
+                Amarillo
+            </button>
+        </div>
 
         <p class="product-description">
-
-            Selección de bebidas gaseosas de Coca-Cola, con opciones para
-            todos los gustos: Quatro, soda, Coca-Cola Zero, Coca-Cola y Canada Dry.
-
+            Té Hatsu listo para tomar, ligero y refrescante, disponible en sus variedades lila, blanco y amarillo.
         </p>
-
     </div>
-
 </div>
 
 
@@ -729,7 +807,7 @@
 
     <img
         src="../media/fotos platos/agua-con-gas.jpeg"
-        alt="Botella de Agua"
+        alt="Agua Cristal"
         class="product-image"
         id="imagen-botella-agua"
     >
@@ -738,7 +816,7 @@
 
         <div class="product-header">
 
-            <h3>Botella de Agua</h3>
+            <h3>Agua Cristal</h3>
 
             <span class="price">$7.000</span>
 
@@ -934,6 +1012,8 @@ function cambiarImagen(
 
 </script>
 
+
+<script src="../js/imagenes.js"></script>
 
 </body>
 

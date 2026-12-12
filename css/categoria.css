@@ -758,6 +758,32 @@ PANINI - ESTILO COMO BEBIDAS
 }
 
 /* ======================================
+PANINI - ADICIONES
+====================================== */
+
+.lista-adiciones {
+    list-style: none;
+    margin-top: 12px;
+}
+
+.lista-adiciones li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(183, 138, 82, .45);
+
+    color: var(--texto);
+    font-size: .95rem;
+}
+
+.lista-adiciones li:last-child {
+    border-bottom: none;
+}
+
+/* ======================================
 MIXTOS
 ====================================== */
 

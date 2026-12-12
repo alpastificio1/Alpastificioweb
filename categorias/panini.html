@@ -64,6 +64,63 @@
 
 
 <!-- =================================
+     PANINO CAPRESE
+     SIN GRATINAR / GRATINADO
+================================== -->
+
+<div class="product product-panino-caprese">
+    <img
+        src="../media/fotos platos/panino-caprese.jpeg"
+        alt="Panino Caprese"
+        class="product-image"
+        id="imagen-panino-caprese"
+    >
+    <div class="product-info">
+        <div class="product-header">
+            <h3>Panino Caprese</h3>
+            <span class="price">$36.000</span>
+        </div>
+
+        <div class="product-options">
+            <!-- SIN GRATINAR -->
+            <button
+                type="button"
+                class="option-button active"
+                onclick="cambiarImagen(
+                    'imagen-panino-caprese',
+                    '../media/fotos platos/panino-caprese.jpeg',
+                    '$36.000',
+                    'Pan artesanal con stracciatella, pesto, tomate cherry, rúgula, reducción balsámica y tomates secos. Una interpretación fresca y aromática de los sabores italianos.',
+                    this
+                )"
+            >
+                Sin gratinar
+            </button>
+
+            <!-- GRATINADO -->
+            <button
+                type="button"
+                class="option-button"
+                onclick="cambiarImagen(
+                    'imagen-panino-caprese',
+                    '../media/fotos platos/panino-caprese-gratinado.jpeg',
+                    '$36.000 + $10.000',
+                    'Pan artesanal con stracciatella, pesto, tomate cherry, rúgula, reducción balsámica y tomates secos. Una interpretación fresca y aromática de los sabores italianos. Gratinado para un acabado más dorado y crujiente.',
+                    this
+                )"
+            >
+                Gratinado
+            </button>
+        </div>
+
+        <p class="product-description">
+            Pan artesanal con stracciatella, pesto, tomate cherry, rúgula, reducción balsámica y tomates secos. Una interpretación fresca y aromática de los sabores italianos.
+        </p>
+    </div>
+</div>
+
+
+<!-- =================================
      PANINO HAWAIANO
      SIN GRATINAR / GRATINADO
 ================================== -->
@@ -72,7 +129,7 @@
 <div class="product product-panino-hawaiano">
 
     <img
-        src="../media/fotos platos/panino-hawaiano.jpeg"
+        src="../media/fotos platos/panino-hawaiano-gratinado.jpeg"
         alt="Panino Hawaiano"
         class="product-image"
         id="imagen-panino-hawaiano"
@@ -91,7 +148,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-panino-hawaiano',
-                    '../media/fotos platos/panino-hawaiano.jpeg',
+                    '../media/fotos platos/panino-hawaiano-gratinado.jpeg',
                     '$35.000',
                     'Pan artesanal, acompañado de una suave salsa de mayonesa de la casa, tomate rojo, jamón, piña, tocineta y queso mozzarella. Horneado hasta conseguir un ligero tostado y un interior cálido y fundente, donde el dulzor de la piña contrasta con las notas saladas y ahumadas.',
                     this
@@ -234,7 +291,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-panino-milanes',
-                    '../media/fotos platos/panino-milanes-gratinado.jpeg',
+                    '../media/fotos platos/panino-milanes.jpeg',
                     '$36.000 + $10.000',
                     'Pan artesanal, relleno con pollo, champiñones, jamón y queso mozzarella, acompañado de nuestra especial salsa de mayonesa. Horneado hasta lograr una textura ligeramente crujiente por fuera y un interior suave y fundente, en una combinación cálida y llena de sabor. Gratínado para un acabado más dorado y crujiente.',
                     this
@@ -298,7 +355,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-panino-parma',
-                    '../media/fotos platos/panino-parma-gratinado.jpeg',
+                    '../media/fotos platos/panino-parma.jpeg',
                     '$36.000 + $10.000',
                     'Pan artesanal, acompañado de nuestra salsa especial de mayonesa, pollo, bocconcini, pesto y queso mozzarella. Horneado hasta conseguir un ligero tostado, mientras el queso se funde y las notas frescas y aromáticas del pesto realzan la suavidad del pollo. Gratínado para un acabado más dorado y crujiente.',
                     this
@@ -361,7 +418,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-panino-calabria',
-                    '../media/fotos platos/panino-calabria-gratinado.jpeg',
+                    '../media/fotos platos/panino-calabria.jpeg',
                     '$37.000 + $10.000',
                     'Pan artesanal, acompañado de salsa de mayonesa de la casa, salami, bocconcini, tomates secos, rúgula y queso mozzarella. Llevado al horno para conseguir un delicado tostado y un interior fundente, donde los sabores intensos de los embutidos se equilibran con la frescura de la rúgula y el carácter de los tomates secos. Gratínado para un acabado más dorado y crujiente.',
                     this
@@ -442,6 +499,84 @@
             fundente, donde la suavidad del jamón y los champiñones se encuentra
             con el carácter intenso del queso azul.
         </p>
+    </div>
+</div>
+
+
+<!-- =================================
+     ADICIONES
+================================== -->
+
+<div class="product product-adiciones">
+    <div class="product-info">
+        <div class="product-header">
+            <h3>Adiciones</h3>
+        </div>
+        <p class="product-description">
+            Complementa tu panino o tu plato con nuestras adiciones.
+        </p>
+        <ul class="lista-adiciones">
+            <li>
+                <span>Papas a la francesa</span>
+                <span class="price">$8.000</span>
+            </li>
+            <li>
+                <span>Pechuga de pollo</span>
+                <span class="price">$10.000</span>
+            </li>
+            <li>
+                <span>Champiñones</span>
+                <span class="price">$5.000</span>
+            </li>
+            <li>
+                <span>Queso parmesano</span>
+                <span class="price">$3.000</span>
+            </li>
+            <li>
+                <span>Panes</span>
+                <span class="price">$7.000</span>
+            </li>
+            <li>
+                <span>Michelado</span>
+                <span class="price">$3.000</span>
+            </li>
+            <li>
+                <span>Mozzarella</span>
+                <span class="price">$6.000</span>
+            </li>
+            <li>
+                <span>Maíz tierno</span>
+                <span class="price">$3.000</span>
+            </li>
+            <li>
+                <span>Tocineta</span>
+                <span class="price">$6.000</span>
+            </li>
+            <li>
+                <span>Jamón ahumado</span>
+                <span class="price">$4.000</span>
+            </li>
+            <li>
+                <span>Jamón serrano</span>
+                <span class="price">$10.000</span>
+            </li>
+            <li>
+                <span>Ensalada de la casa</span>
+                <span class="price">$10.000</span>
+            </li>
+            <li>
+                <span>Ensalada césar</span>
+                <span class="price">$10.000</span>
+            </li>
+            <li>
+                <span>Pepperoni</span>
+                <span class="price">$6.000</span>
+            </li>
+            <li>
+                <span>Salami</span>
+                <span class="price">$6.000</span>
+            </li>
+        </ul>
     </div>
 </div>
 
@@ -550,6 +685,8 @@ function cambiarImagen(
 }
 </script>
 
+
+<script src="../js/imagenes.js"></script>
 
 </body>
 </html>

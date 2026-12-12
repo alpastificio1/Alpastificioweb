@@ -56,6 +56,28 @@
 
 <section class="products">
 
+<!-- =================================
+     MÍTICA GOLDEN BEER
+================================== -->
+
+<div class="product product-cerveza-mitica-dorada">
+    <img
+        src="../media/fotos platos/cerveza-mitica-dorada.jpeg"
+        alt="Mítica Golden Beer"
+        class="product-image"
+    >
+    <div class="product-info">
+        <div class="product-header">
+            <h3>Mítica Golden Beer</h3>
+            <span class="price">$13.000</span>
+        </div>
+        <p class="product-description">
+            Golden beer with a smooth and refreshing character, with a pleasant balance between malty notes and a light finish.
+        </p>
+    </div>
+</div>
+
+
 <!-- ======================================
      IMPORTED BEERS
      CORONA / STELLA ARTOIS
@@ -63,7 +85,7 @@
 
 <div class="product product-cervezas-importadas">
     <img
-        src="../media/fotos platos/corona.jpeg"
+        src="../media/fotos platos/cervezas-importadas.jpeg"
         alt="Imported Beers"
         class="product-image"
         id="imagen-cervezas-importadas"
@@ -71,7 +93,7 @@
     <div class="product-info">
         <div class="product-header">
             <h3>Imported Beers</h3>
-            <span class="price">$13.000</span>
+            <span class="price">$12.000</span>
         </div>
 
         <div class="product-options">
@@ -81,8 +103,8 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-cervezas-importadas',
-                    '../media/fotos platos/corona.jpeg',
-                    '$13.000',
+                    '../media/fotos platos/cervezas-importadas.jpeg',
+                    '$12.000',
                     'Selection of imported beers with a refreshing and balanced character, available in Corona and Stella Artois. Ideal to accompany our dishes.',
                     this
                 )"
@@ -96,8 +118,8 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-cervezas-importadas',
-                    '../media/fotos platos/stella-artois.jpeg',
-                    '$13.000',
+                    '../media/fotos platos/cervezas-importadas.jpeg',
+                    '$12.000',
                     'Selection of imported beers with a refreshing and balanced character, available in Corona and Stella Artois. Ideal to accompany our dishes.',
                     this
                 )"
@@ -121,7 +143,7 @@
 
 <div class="product product-cervezas-nacionales">
     <img
-        src="../media/fotos platos/club-colombia.jpeg"
+        src="../media/fotos platos/cervezas-nacionales.jpeg"
         alt="National Beers"
         class="product-image"
         id="imagen-cervezas-nacionales"
@@ -129,7 +151,7 @@
     <div class="product-info">
         <div class="product-header">
             <h3>National Beers</h3>
-            <span class="price">$10.000</span>
+            <span class="price">$9.000</span>
         </div>
 
         <div class="product-options">
@@ -139,8 +161,8 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-cervezas-nacionales',
-                    '../media/fotos platos/club-colombia.jpeg',
-                    '$10.000',
+                    '../media/fotos platos/cervezas-nacionales.jpeg',
+                    '$9.000',
                     'Selection of refreshing and light Colombian beers, available in Club Colombia, Águila Light and Poker, perfect to accompany the table.',
                     this
                 )"
@@ -154,8 +176,8 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-cervezas-nacionales',
-                    '../media/fotos platos/aguila-light.jpeg',
-                    '$10.000',
+                    '../media/fotos platos/cervezas-nacionales.jpeg',
+                    '$9.000',
                     'Selection of refreshing and light Colombian beers, available in Club Colombia, Águila Light and Poker, perfect to accompany the table.',
                     this
                 )"
@@ -169,8 +191,8 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-cervezas-nacionales',
-                    '../media/fotos platos/poker.jpeg',
-                    '$10.000',
+                    '../media/fotos platos/cervezas-nacionales.jpeg',
+                    '$9.000',
                     'Selection of refreshing and light Colombian beers, available in Club Colombia, Águila Light and Poker, perfect to accompany the table.',
                     this
                 )"
@@ -491,6 +513,8 @@ function cambiarImagen(
     boton.classList.add('active');
 }
 </script>
+
+<script src="../js/imagenes.js"></script>
 
 </body>
 </html>

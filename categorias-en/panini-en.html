@@ -64,6 +64,63 @@
 
 
 <!-- =================================
+     PANINO CAPRESE
+     NOT GRATINATED / GRATINATED
+================================== -->
+
+<div class="product product-panino-caprese">
+    <img
+        src="../media/fotos platos/panino-caprese.jpeg"
+        alt="Panino Caprese"
+        class="product-image"
+        id="imagen-panino-caprese"
+    >
+    <div class="product-info">
+        <div class="product-header">
+            <h3>Panino Caprese</h3>
+            <span class="price">$36.000</span>
+        </div>
+
+        <div class="product-options">
+            <!-- NOT GRATINATED -->
+            <button
+                type="button"
+                class="option-button active"
+                onclick="cambiarImagen(
+                    'imagen-panino-caprese',
+                    '../media/fotos platos/panino-caprese.jpeg',
+                    '$36.000',
+                    'Artisan bread with stracciatella, pesto, cherry tomatoes, arugula, balsamic reduction and sun-dried tomatoes. A fresh and aromatic interpretation of Italian flavors.',
+                    this
+                )"
+            >
+                Not gratinated
+            </button>
+
+            <!-- GRATINATED -->
+            <button
+                type="button"
+                class="option-button"
+                onclick="cambiarImagen(
+                    'imagen-panino-caprese',
+                    '../media/fotos platos/panino-caprese-gratinado.jpeg',
+                    '$36.000 + $10.000',
+                    'Artisan bread with stracciatella, pesto, cherry tomatoes, arugula, balsamic reduction and sun-dried tomatoes. A fresh and aromatic interpretation of Italian flavors. Gratinated for a more golden and crispy finish.',
+                    this
+                )"
+            >
+                Gratinated
+            </button>
+        </div>
+
+        <p class="product-description">
+            Artisan bread with stracciatella, pesto, cherry tomatoes, arugula, balsamic reduction and sun-dried tomatoes. A fresh and aromatic interpretation of Italian flavors.
+        </p>
+    </div>
+</div>
+
+
+<!-- =================================
      PANINO HAWAIANO
      NOT GRATINATED / GRATINATED
 ================================== -->
@@ -72,7 +129,7 @@
 <div class="product product-panino-hawaiano">
 
     <img
-        src="../media/fotos platos/panino-hawaiano.jpeg"
+        src="../media/fotos platos/panino-hawaiano-gratinado.jpeg"
         alt="Panino Hawaiano"
         class="product-image"
         id="imagen-panino-hawaiano"
@@ -91,7 +148,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-panino-hawaiano',
-                    '../media/fotos platos/panino-hawaiano.jpeg',
+                    '../media/fotos platos/panino-hawaiano-gratinado.jpeg',
                     '$35.000',
                     'Artisan bread, accompanied by a smooth house-made mayonnaise sauce, red tomato, ham, pineapple, bacon and mozzarella cheese. Baked to achieve a light toast and a warm, melting interior, where the sweetness of the pineapple contrasts with the salty and smoky notes.',
                     this
@@ -233,7 +290,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-panino-milanes',
-                    '../media/fotos platos/panino-milanes-gratinado.jpeg',
+                    '../media/fotos platos/panino-milanes.jpeg',
                     '$36.000 + $10.000',
                     'Artisan bread, filled with chicken, mushrooms, ham and mozzarella cheese, accompanied by our special mayonnaise sauce. Baked to achieve a slightly crispy texture on the outside and a soft, melting interior, in a warm and flavorful combination. Gratinated for a more golden and crispy finish.',
                     this
@@ -296,7 +353,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-panino-parma',
-                    '../media/fotos platos/panino-parma-gratinado.jpeg',
+                    '../media/fotos platos/panino-parma.jpeg',
                     '$36.000 + $10.000',
                     'Artisan bread, accompanied by our special mayonnaise sauce, chicken, bocconcini, pesto and mozzarella cheese. Baked to achieve a light toast, while the cheese melts and the fresh and aromatic notes of the pesto enhance the tenderness of the chicken. Gratinated for a more golden and crispy finish.',
                     this
@@ -359,7 +416,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-panino-calabria',
-                    '../media/fotos platos/panino-calabria-gratinado.jpeg',
+                    '../media/fotos platos/panino-calabria.jpeg',
                     '$37.000 + $10.000',
                     'Artisan bread, accompanied by house-made mayonnaise sauce, salami, bocconcini, sun-dried tomatoes, arugula and mozzarella cheese. Baked to achieve a delicate toast and a melting interior, where the intense flavors of the cured meats balance with the freshness of the arugula and the character of the sun-dried tomatoes. Gratinated for a more golden and crispy finish.',
                     this
@@ -440,6 +497,84 @@
             where the tenderness of the ham and mushrooms meets the intense
             character of the blue cheese.
         </p>
+    </div>
+</div>
+
+
+<!-- =================================
+     ADD-ONS
+================================== -->
+
+<div class="product product-adiciones">
+    <div class="product-info">
+        <div class="product-header">
+            <h3>Add-ons</h3>
+        </div>
+        <p class="product-description">
+            Complete your panino or your dish with our add-ons.
+        </p>
+        <ul class="lista-adiciones">
+            <li>
+                <span>French fries</span>
+                <span class="price">$8.000</span>
+            </li>
+            <li>
+                <span>Chicken breast</span>
+                <span class="price">$10.000</span>
+            </li>
+            <li>
+                <span>Mushrooms</span>
+                <span class="price">$5.000</span>
+            </li>
+            <li>
+                <span>Parmesan cheese</span>
+                <span class="price">$3.000</span>
+            </li>
+            <li>
+                <span>Bread</span>
+                <span class="price">$7.000</span>
+            </li>
+            <li>
+                <span>Michelada style</span>
+                <span class="price">$3.000</span>
+            </li>
+            <li>
+                <span>Mozzarella</span>
+                <span class="price">$6.000</span>
+            </li>
+            <li>
+                <span>Sweet corn</span>
+                <span class="price">$3.000</span>
+            </li>
+            <li>
+                <span>Bacon</span>
+                <span class="price">$6.000</span>
+            </li>
+            <li>
+                <span>Smoked ham</span>
+                <span class="price">$4.000</span>
+            </li>
+            <li>
+                <span>Serrano ham</span>
+                <span class="price">$10.000</span>
+            </li>
+            <li>
+                <span>House salad</span>
+                <span class="price">$10.000</span>
+            </li>
+            <li>
+                <span>Caesar salad</span>
+                <span class="price">$10.000</span>
+            </li>
+            <li>
+                <span>Pepperoni</span>
+                <span class="price">$6.000</span>
+            </li>
+            <li>
+                <span>Salami</span>
+                <span class="price">$6.000</span>
+            </li>
+        </ul>
     </div>
 </div>
 
@@ -547,6 +682,8 @@ function cambiarImagen(
 }
 </script>
 
+
+<script src="../js/imagenes.js"></script>
 
 </body>
 </html>
