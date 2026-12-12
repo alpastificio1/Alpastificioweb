@@ -1,70 +1,63 @@
 /* ======================================
-   IMÁGENES DE RESPALDO
+   FOTOS QUE TODAVÍA NO EXISTEN
 
-   Si una foto todavía no existe en media,
-   se muestra en su lugar:
-   1. la imagen indicada en data-respaldo, o
-   2. la imagen de la categoría (category-image).
+   Si una foto no se encuentra en la carpeta
+   media, no se muestra (ni icono roto ni otra
+   foto en su lugar): la imagen recibe la clase
+   "sin-foto" y la tarjeta se ve solo con texto.
 
    Cuando subas la foto con el nombre que aparece
    en el src, se mostrará automáticamente.
    ====================================== */
 
 (function () {
-    var hero = document.querySelector('.category-image');
     var imagenes = document.querySelectorAll('img');
 
-    function respaldoDe(imagen) {
-        var propio = imagen.getAttribute('data-respaldo');
+    /* Las tarjetas que giran calculan su altura con
+       el evento resize: se avisa cuando cambia una foto */
+    var avisoPendiente = false;
 
-        if (propio) {
-            return new URL(propio, document.baseURI).href;
-        }
-
-        return hero && imagen !== hero ? hero.src : '';
-    }
-
-    function estaRota(imagen) {
-        return imagen.complete && imagen.naturalWidth === 0 && imagen.getAttribute('src');
-    }
-
-    function aplicarRespaldo(imagen) {
-        var respaldo = respaldoDe(imagen);
-
-        /* Evita un ciclo si el respaldo tampoco carga */
-        if (!respaldo || imagen.src === respaldo) {
+    function recalcularAlturas() {
+        if (avisoPendiente) {
             return;
         }
 
-        imagen.src = respaldo;
+        avisoPendiente = true;
+
+        requestAnimationFrame(function () {
+            avisoPendiente = false;
+            window.dispatchEvent(new Event('resize'));
+        });
     }
 
-    /* Si la portada cambió a su respaldo, las fotos que
-       apuntaban a la portada rota se vuelven a intentar */
-    function reintentar() {
-        imagenes.forEach(function (imagen) {
-            if (imagen !== hero && estaRota(imagen)) {
-                aplicarRespaldo(imagen);
-            }
-        });
+    function ocultar(imagen) {
+        if (!imagen.classList.contains('sin-foto')) {
+            imagen.classList.add('sin-foto');
+            recalcularAlturas();
+        }
+    }
+
+    function mostrar(imagen) {
+        if (imagen.classList.contains('sin-foto')) {
+            imagen.classList.remove('sin-foto');
+            recalcularAlturas();
+        }
     }
 
     imagenes.forEach(function (imagen) {
         imagen.addEventListener('error', function () {
-            aplicarRespaldo(imagen);
+            ocultar(imagen);
+        });
 
-            if (imagen === hero) {
-                reintentar();
-            }
+        /* Al cambiar de opción (bebidas, panini...) la
+           nueva foto puede existir aunque la anterior no */
+        imagen.addEventListener('load', function () {
+            mostrar(imagen);
         });
 
         /* La imagen pudo fallar antes de que cargara este script */
-        if (estaRota(imagen)) {
-            aplicarRespaldo(imagen);
+        if (imagen.complete && imagen.naturalWidth === 0 && imagen.getAttribute('src')) {
+            ocultar(imagen);
         }
     });
-
-    if (hero && estaRota(hero)) {
-        reintentar();
-    }
 })();

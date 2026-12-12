@@ -120,6 +120,31 @@ HERO
     transition: .5s;
 }
 
+/* ======================================
+FOTOS QUE TODAVÍA NO EXISTEN
+(js/imagenes.js les pone la clase sin-foto;
+al subir la foto se muestran solas)
+====================================== */
+
+img.sin-foto,
+.product-back-image:has(> img.sin-foto) {
+    display: none !important;
+}
+
+/* Portada sin foto */
+
+.category-hero:has(.sin-foto) {
+    height: auto;
+    min-height: 180px;
+    background: var(--verde);
+}
+
+.category-hero:has(.sin-foto) .category-overlay {
+    position: relative;
+    min-height: 180px;
+    background: none;
+}
+
 .category-hero:hover .category-image {
     transform: scale(1.05);
 }
@@ -730,7 +755,8 @@ BEBIDAS, MENÚ INFANTIL, ALCOHÓLICAS Y CÓCTELES
 PANINI - ESTILO COMO BEBIDAS
 ====================================== */
 
-.categoria-panini .product {
+.categoria-panini .product,
+.categoria-adiciones .product {
     background: var(--blanco);
     border-radius: 18px;
     border-left: 6px solid var(--ocre);
@@ -744,7 +770,8 @@ PANINI - ESTILO COMO BEBIDAS
     transition: transform .3s ease;
 }
 
-.categoria-panini .product:hover {
+.categoria-panini .product:hover,
+.categoria-adiciones .product:hover {
     transform: translateY(-3px);
 }
 
@@ -758,7 +785,7 @@ PANINI - ESTILO COMO BEBIDAS
 }
 
 /* ======================================
-PANINI - ADICIONES
+ADICIONES
 ====================================== */
 
 .lista-adiciones {

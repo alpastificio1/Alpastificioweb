@@ -405,6 +405,29 @@ body{
 
 
 /* ===========================
+   ADICIONES
+=========================== */
+
+.card-extras img{
+
+    object-position:center 50%;
+
+}
+
+
+/* ===========================
+   TARJETA SIN FOTO
+   (mientras no exista la imagen)
+=========================== */
+
+.card img.sin-foto{
+
+    display:none;
+
+}
+
+
+/* ===========================
    INFO
 =========================== */
 
