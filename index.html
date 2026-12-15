@@ -9,13 +9,17 @@
 
     <title>Al Pastificio</title>
 
+    <meta name="description" content="Al Pastificio, comida de Italia. Consulta nuestro menú en español o en inglés.">
+
+    <meta name="theme-color" content="#761F1E">
+
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap"
         rel="stylesheet"
     >
 
     <!-- CSS PRINCIPAL -->
-    <link rel="stylesheet" href="home.css?v=4">
+    <link rel="stylesheet" href="home.css?v=7">
 
 </head>
 
@@ -23,122 +27,78 @@
 <body>
 
 
+    <!-- Fondo: contraportada de la carta (fija al bajar) -->
+    <div class="fondo" aria-hidden="true"></div>
+
+
     <main class="home">
 
 
         <!-- =================================
-             CAPA 1
-             IMAGEN DE FONDO
+             PORTADA
+             Franja de mantel y logo,
+             como la portada de la carta
         ================================== -->
 
-        <div class="fondo"></div>
+        <header class="portada">
+
+            <div class="franja" aria-hidden="true"></div>
+
+            <div class="portada-logo">
+
+                <img
+                    src="media/logo-al-pastificio.png"
+                    alt="Al Pastificio - Comida de Italia"
+                    class="logo"
+                    width="900"
+                    height="419"
+                >
+
+            </div>
+
+        </header>
 
 
         <!-- =================================
-             CAPA 2
-             RECTÁNGULO SUPERIOR
+             BIENVENIDA + IDIOMAS
         ================================== -->
 
-        <div class="rectangulo-superior"></div>
+        <section class="bienvenida">
 
+            <h1>Bienvenido</h1>
 
-        <!-- =================================
-             CAPA 2
-             RECTÁNGULO INFERIOR
-        ================================== -->
-
-        <div class="rectangulo-inferior"></div>
-
-
-        <!-- =================================
-             CAPA 3
-             BOTONES DE IDIOMA
-        ================================== -->
-
-        <div class="idiomas">
-
-            <a
-                class="btn"
-                href="menu-es.html"
-            >
-                🇪🇸 Español
-            </a>
-
-
-            <a
-                class="btn"
-                href="menu-en.html"
-            >
-                🇺🇸 English
-            </a>
-
-        </div>
-
-
-        <!-- =================================
-             CAPA 4
-             LOGO + TEXTOS + DECORACIÓN
-        ================================== -->
-
-        <div class="contenido">
-
-
-            <!-- LOGO -->
-
-            <img
-                src="media/logo web.png"
-                alt="Al Pastificio - Comida de Italia"
-                class="logo"
-            >
-
-
-            <!-- BIENVENIDO -->
-
-            <h1>
-                Bienvenido
-            </h1>
-
-
-            <!-- DECORACIÓN -->
-
-            <div class="decoracion">
-
+            <div class="decoracion" aria-hidden="true">
                 <span></span>
-
             </div>
 
+            <p class="detalle">Auténtica comida italiana</p>
 
-            <!-- TEXTO INFERIOR -->
+            <nav class="idiomas" aria-label="Idioma del menú">
 
-            <div class="detalle">
+                <a class="btn" href="menu-es.html" hreflang="es" lang="es">
+                    <span class="btn-etiqueta">Ver el menú</span>
+                    <span class="btn-idioma">Español</span>
+                </a>
 
-                Auténtica comida italiana
+                <a class="btn" href="menu-en.html" hreflang="en" lang="en">
+                    <span class="btn-etiqueta">See the menu</span>
+                    <span class="btn-idioma">English</span>
+                </a>
 
-            </div>
+            </nav>
 
-
-        </div>
+        </section>
 
 
         <!-- =================================
-             CAPA 7
              REDES SOCIALES
         ================================== -->
 
-        <section class="redes">
+        <section class="redes" aria-labelledby="titulo-redes">
 
-
-            <h2 class="titulo-redes">
-                Síguenos
-            </h2>
-
+            <h2 class="titulo-redes" id="titulo-redes">Síguenos</h2>
 
             <div class="redes-grid">
-
-
-                <!-- =================================
-                     INSTAGRAM
-                ================================== -->
 
                 <a
                     href="https://www.instagram.com/alpastificio/"
@@ -146,31 +106,11 @@
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-
-                    <div class="red-social-icono">
-
-                        <img
-                            src="media/instagram.png"
-                            alt="Instagram"
-                        >
-
-                    </div>
-
-
-                    <div class="red-social-info">
-
-                        <h3>
-                            Instagram
-                        </h3>
-
-                    </div>
-
+                    <span class="red-social-icono">
+                        <img src="media/instagram.png" alt="" width="192" height="192">
+                    </span>
+                    <span class="red-social-nombre">Instagram</span>
                 </a>
-
-
-                <!-- =================================
-                     FACEBOOK
-                ================================== -->
 
                 <a
                     href="https://www.facebook.com/profile.php?id=61591106557428"
@@ -178,31 +118,11 @@
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-
-                    <div class="red-social-icono">
-
-                        <img
-                            src="media/facebook.png"
-                            alt="Facebook"
-                        >
-
-                    </div>
-
-
-                    <div class="red-social-info">
-
-                        <h3>
-                            Facebook
-                        </h3>
-
-                    </div>
-
+                    <span class="red-social-icono">
+                        <img src="media/facebook.png" alt="" width="192" height="191">
+                    </span>
+                    <span class="red-social-nombre">Facebook</span>
                 </a>
-
-
-                <!-- =================================
-                     TIKTOK
-                ================================== -->
 
                 <a
                     href="https://www.tiktok.com/@al.pastificio"
@@ -210,31 +130,11 @@
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-
-                    <div class="red-social-icono">
-
-                        <img
-                            src="media/tiktok.png"
-                            alt="TikTok"
-                        >
-
-                    </div>
-
-
-                    <div class="red-social-info">
-
-                        <h3>
-                            TikTok
-                        </h3>
-
-                    </div>
-
+                    <span class="red-social-icono">
+                        <img src="media/tiktok.png" alt="" width="192" height="196">
+                    </span>
+                    <span class="red-social-nombre">TikTok</span>
                 </a>
-
-
-                <!-- =================================
-                     WHATSAPP
-                ================================== -->
 
                 <a
                     href="https://wa.me/573044861540"
@@ -242,30 +142,13 @@
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-
-                    <div class="red-social-icono">
-
-                        <img
-                            src="media/whatsapp.png"
-                            alt="WhatsApp"
-                        >
-
-                    </div>
-
-
-                    <div class="red-social-info">
-
-                        <h3>
-                            WhatsApp
-                        </h3>
-
-                    </div>
-
+                    <span class="red-social-icono">
+                        <img src="media/whatsapp.png" alt="" width="192" height="192">
+                    </span>
+                    <span class="red-social-nombre">WhatsApp</span>
                 </a>
 
-
             </div>
-
 
         </section>
 

@@ -838,3 +838,30 @@ así no cambia el espacio interior.
         conic-gradient(from 45deg, #5E3D2C 25%, #3A2B22 0 50%, #5E3D2C 0 75%, #3A2B22 0) left bottom 3px / 18px 18px repeat-x border-box,
         linear-gradient(var(--madera), var(--madera)) padding-box;
 }
+
+/* ===========================
+   LOGO DEL ENCABEZADO
+   Logo recortado (sin espacio vacío) con los
+   puntos de la bandera, más grande y con
+   márgenes parejos.
+=========================== */
+
+.header .logo{
+
+    width:210px;
+
+    max-width:78%;
+
+    margin:0 auto 20px;
+
+}
+
+@media (min-width:700px){
+
+    .header .logo{
+
+        width:245px;
+
+    }
+
+}

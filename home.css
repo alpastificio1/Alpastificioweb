@@ -1,6 +1,10 @@
 /* =====================================
    AL PASTIFICIO
-   HOME
+   PORTADA (index)
+   Inspirada en la portada de la carta:
+   fondo vinotinto con dibujos, el logo
+   entre dos franjas de mantel terracota
+   y botones de papel como las tarjetas.
 ===================================== */
 
 
@@ -10,41 +14,29 @@
 
 :root{
 
-    --azul:#183640;
+    --vinotinto:#761F1E;
 
-    --azul-oscuro:#102A33;
+    --terracota:#C4673F;
 
-    --verde-olivo:#4A5A37;
+    --papel:#FFFDF8;
 
-    --verde-hover:#5D6D45;
-
-    --crema:#F8F5EF;
-
-    --papel:#F8F3E8;
+    --crema:#F8F3E8;
 
     --madera:#3B2A20;
 
+    --verde-olivo:#4A5A37;
+
     --dorado:#B78A52;
 
-    --blanco:#FFFFFF;
+    --dorado-claro:#E2C48F;
 
-    --texto:#35291F;
-
-
-    /* RECTÁNGULO SUPERIOR */
-
-    --rectangulosuperior:#44352b;
-
-
-    /* RECTÁNGULO INFERIOR */
-
-    --rectangulo-inferior:#44352b;
+    --ocre-texto:#8A6638;
 
 }
 
 
 /* =====================================
-   RESET
+   BASE
 ===================================== */
 
 *{
@@ -57,173 +49,108 @@
 
 }
 
-
 html{
 
-    width:100%;
-
     min-height:100%;
+
+    background-color:var(--vinotinto);
 
     scroll-behavior:smooth;
 
 }
 
-
 body{
-
-    width:100%;
 
     min-height:100%;
 
-    margin:0;
-
-    padding:0;
-
     font-family:'Lora',Georgia,serif;
 
-    background:var(--rectangulo-inferior);
+    color:var(--crema);
+
+    background-color:var(--vinotinto);
 
     overflow-x:hidden;
-
-    overflow-y:auto;
 
 }
 
 
 /* =====================================
-   CONTENEDOR PRINCIPAL
+   FONDO: CONTRAPORTADA DE LA CARTA
+   Celular: imagen vertical completa.
+   PC/tablet horizontal: imagen ancha en
+   alta resolución (no se ve borrosa).
+===================================== */
+
+.fondo{
+
+    position:fixed;
+
+    inset:0;
+
+    height:100vh;
+
+    height:100lvh;
+
+    z-index:0;
+
+    pointer-events:none;
+
+    background-color:var(--vinotinto);
+
+    background-image:
+        linear-gradient(rgba(40,8,8,.30), rgba(40,8,8,.30)),
+        url("media/contraportada.jpg");
+
+    background-image:
+        linear-gradient(rgba(40,8,8,.30), rgba(40,8,8,.30)),
+        image-set(
+            url("media/contraportada.webp") type("image/webp"),
+            url("media/contraportada.jpg") type("image/jpeg")
+        );
+
+    background-size:cover;
+
+    background-position:center center;
+
+    background-repeat:no-repeat;
+
+}
+
+@media (min-width:700px) and (orientation:landscape){
+
+    .fondo{
+
+        background-image:
+            linear-gradient(rgba(40,8,8,.30), rgba(40,8,8,.30)),
+            url("media/contraportada-pc.jpg");
+
+        background-image:
+            linear-gradient(rgba(40,8,8,.30), rgba(40,8,8,.30)),
+            image-set(
+                url("media/contraportada-pc.webp") type("image/webp"),
+                url("media/contraportada-pc.jpg") type("image/jpeg")
+            );
+
+        background-position:center top;
+
+    }
+
+}
+
+
+/* =====================================
+   CONTENEDOR
 ===================================== */
 
 .home{
 
     position:relative;
 
-    width:100%;
+    z-index:1;
 
     min-height:100vh;
 
     min-height:100svh;
-
-    padding-bottom:40px;
-
-    background:var(--rectangulo-inferior);
-
-}
-
-
-/* =====================================
-   CAPA 1
-   IMAGEN DE FONDO
-
-   COMPLETAMENTE INDEPENDIENTE
-===================================== */
-
-.fondo{
-
-    position:absolute;
-
-    top:0;
-
-    left:0;
-
-    width:100%;
-
-    height:620px;
-
-    /* Contraportada de la carta (última página del PDF) */
-    background-color:#761f1e;
-
-    background-image:
-
-        linear-gradient(
-
-            rgba(40,8,8,.30),
-
-            rgba(40,8,8,.30)
-
-        ),
-
-        url("media/contraportada.jpg");
-
-    background-size:cover;
-
-    background-position:center top;
-
-    background-repeat:no-repeat;
-
-    z-index:1;
-
-    pointer-events:none;
-
-}
-
-
-/* =====================================
-   CAPA 2
-   RECTÁNGULO SUPERIOR
-===================================== */
-
-.rectangulo-superior{
-
-    position:absolute;
-
-    top:0;
-
-    left:0;
-
-    width:100%;
-
-    height:135px;
-
-    background:var(--rectangulosuperior);
-
-    z-index:2;
-
-}
-
-
-/* =====================================
-   CAPA 2
-   RECTÁNGULO INFERIOR
-===================================== */
-
-.rectangulo-inferior{
-
-    position:absolute;
-
-    top:520px;
-
-    left:0;
-
-    width:100%;
-
-    height:calc(100% - 520px);
-
-    min-height:500px;
-
-    background:var(--rectangulo-inferior);
-
-    z-index:2;
-
-}
-
-
-/* =====================================
-   CAPA 3
-   BOTONES DE IDIOMA
-===================================== */
-
-.idiomas{
-
-    position:absolute;
-
-    z-index:5;
-
-    top:300px;
-
-    left:0;
-
-    width:100%;
 
     display:flex;
 
@@ -231,170 +158,106 @@ body{
 
     align-items:center;
 
-    gap:10px;
-
-}
-
-
-/* =====================================
-   BOTONES
-===================================== */
-
-.btn{
-
-    width:calc(100% - 40px);
-
-    max-width:330px;
-
-    height:48px;
-
-    display:flex;
-
-    align-items:center;
-
     justify-content:center;
 
-    background:var(--verde-olivo);
+    gap:clamp(16px, 2.8vh, 30px);
 
-    color:var(--blanco);
-
-    text-decoration:none;
-
-    border-radius:6px;
-
-    border:1px solid rgba(183,138,82,.45);
-
-    font-size:14px;
-
-    font-weight:600;
-
-    letter-spacing:.2px;
-
-    box-shadow:
-
-        0 4px 12px
-
-        rgba(0,0,0,.30);
-
-    transition:.25s ease;
-
-}
-
-
-.btn:hover{
-
-    background:var(--verde-hover);
-
-    border-color:var(--dorado);
-
-    transform:translateY(-2px);
-
-}
-
-
-.btn:active{
-
-    transform:scale(.98);
+    padding:clamp(16px, 3vh, 36px) 0 clamp(22px, 4vh, 44px);
 
 }
 
 
 /* =====================================
-   CAPA 4
-   LOGO + TEXTOS + DECORACIÓN
+   PORTADA: LOGO ENTRE FRANJAS
 ===================================== */
 
-.contenido{
-
-    position:absolute;
-
-    z-index:6;
-
-    top:0;
-
-    left:0;
+.portada{
 
     width:100%;
 
-    height:620px;
+}
 
-    pointer-events:none;
+/* Franja de mantel: dos líneas terracota
+   con una hilera de rombos, como en la carta */
+.franja{
+
+    height:34px;
+
+    border-top:4px solid var(--terracota);
+
+    border-bottom:4px solid var(--terracota);
+
+    background:
+        conic-gradient(
+            from 45deg,
+            rgba(196,103,63,.32) 25%,
+            rgba(40,8,8,.28) 0 50%,
+            rgba(196,103,63,.32) 0 75%,
+            rgba(40,8,8,.28) 0
+        )
+        center / 26px 26px repeat-x;
 
 }
 
+.portada-logo{
 
-/* =====================================
-   LOGO
-===================================== */
+    display:flex;
+
+    justify-content:center;
+
+    padding:clamp(20px, 3.5vh, 34px) 20px clamp(8px, 1.6vh, 14px);
+
+}
 
 .logo{
 
-    position:absolute;
+    display:block;
 
-    top:0;
-
-    left:50%;
-
-    transform:translateX(-50%);
-
-    width:200px;
+    width:clamp(210px, 58vw, 290px);
 
     height:auto;
 
-    max-width:90%;
-
-    object-fit:contain;
+    filter:drop-shadow(0 3px 10px rgba(0,0,0,.35));
 
 }
 
 
 /* =====================================
-   BIENVENIDO
+   BIENVENIDA
 ===================================== */
 
-h1{
-
-    position:absolute;
-
-    top:210px;
-
-    left:0;
+.bienvenida{
 
     width:100%;
+
+    max-width:520px;
+
+    padding:0 20px;
 
     text-align:center;
 
+}
+
+h1{
+
     font-family:'Cormorant Garamond',Georgia,serif;
+
+    font-style:italic;
+
+    font-weight:600;
+
+    font-size:clamp(2.5rem, 9vw, 3.4rem);
+
+    line-height:1.05;
 
     color:var(--crema);
 
-    font-size:2rem;
-
-    line-height:1.2;
-
-    text-shadow:
-
-        0 3px 10px
-
-        rgba(0,0,0,.65);
+    text-shadow:0 2px 14px rgba(20,4,4,.7);
 
 }
 
-
-/* =====================================
-   DECORACIÓN DORADA
-   DE "BIENVENIDO"
-===================================== */
-
+/* línea · rombo · línea */
 .decoracion{
-
-    position:absolute;
-
-    top:270px;
-
-    left:0;
-
-    width:100%;
 
     display:flex;
 
@@ -402,26 +265,24 @@ h1{
 
     align-items:center;
 
-    gap:9px;
+    gap:10px;
+
+    margin:10px 0 8px;
 
 }
-
 
 .decoracion::before,
 .decoracion::after{
 
     content:"";
 
-    display:block;
-
-    width:38px;
+    width:42px;
 
     height:1px;
 
-    background:var(--dorado);
+    background:var(--dorado-claro);
 
 }
-
 
 .decoracion span{
 
@@ -429,29 +290,48 @@ h1{
 
     height:6px;
 
-    background:var(--dorado);
+    background:var(--dorado-claro);
 
     transform:rotate(45deg);
 
 }
 
-
-/* =====================================
-   TEXTO INFERIOR
-   AUTÉNTICA COMIDA ITALIANA
-===================================== */
-
 .detalle{
 
-    position:absolute;
+    font-size:.72rem;
 
-    z-index:6;
+    font-weight:500;
 
-    top:565px;
+    letter-spacing:.24em;
 
-    left:0;
+    text-transform:uppercase;
 
-    width:100%;
+    color:var(--dorado-claro);
+
+    text-shadow:0 1px 8px rgba(20,4,4,.8);
+
+}
+
+
+/* =====================================
+   BOTONES DE IDIOMA
+   Verde oliva con texto blanco y un
+   filete dorado interior
+===================================== */
+
+.idiomas{
+
+    display:grid;
+
+    grid-template-columns:1fr;
+
+    gap:12px;
+
+    margin-top:clamp(16px, 2.6vh, 24px);
+
+}
+
+.btn{
 
     display:flex;
 
@@ -459,119 +339,159 @@ h1{
 
     align-items:center;
 
-    text-align:center;
+    gap:1px;
 
-    color:var(--crema);
+    padding:11px 18px 12px;
 
-    font-size:10px;
+    background:var(--verde-olivo);
 
-    letter-spacing:1.8px;
+    border:1px solid rgba(183,138,82,.55);
+
+    border-radius:6px;
+
+    box-shadow:
+        inset 0 0 0 4px var(--verde-olivo),
+        inset 0 0 0 5px rgba(226,196,143,.35),
+        0 14px 28px -14px rgba(10,0,0,.8);
+
+    text-decoration:none;
+
+    transition:box-shadow .25s ease, border-color .25s ease, background-color .25s ease;
+
+}
+
+.btn-etiqueta{
+
+    font-size:.62rem;
+
+    font-weight:600;
+
+    letter-spacing:.18em;
 
     text-transform:uppercase;
 
-    text-shadow:
+    color:rgba(255,255,255,.78);
 
-        0 2px 6px
+}
 
-        rgba(0,0,0,.65);
+.btn-idioma{
+
+    font-family:'Cormorant Garamond',Georgia,serif;
+
+    font-style:italic;
+
+    font-weight:600;
+
+    font-size:1.7rem;
+
+    line-height:1.1;
+
+    color:#FFFFFF;
+
+}
+
+@media (hover:hover){
+
+    .btn:hover{
+
+        background:#5D6D45;
+
+        border-color:var(--dorado-claro);
+
+        box-shadow:
+            inset 0 0 0 4px #5D6D45,
+            inset 0 0 0 5px rgba(226,196,143,.6),
+            0 18px 32px -14px rgba(10,0,0,.9);
+
+    }
+
+}
+
+.btn:active{
+
+    background:#435231;
+
+}
+
+.btn:focus-visible,
+.red-social:focus-visible{
+
+    outline:2px solid var(--dorado-claro);
+
+    outline-offset:4px;
 
 }
 
 
 /* =====================================
-   LÍNEA DORADA DEL TEXTO INFERIOR
-===================================== */
-
-.detalle::before{
-
-    content:"";
-
-    width:32px;
-
-    height:1px;
-
-    background:var(--dorado);
-
-    margin-bottom:7px;
-
-}
-
-
-/* =====================================
-   CAPA 7
    REDES SOCIALES
 ===================================== */
 
 .redes{
 
-    position:absolute;
-
-    z-index:7;
-
-    top:600px;
-
-    left:0;
-
     width:100%;
+
+    max-width:520px;
 
     padding:0 20px;
 
+    text-align:center;
+
 }
 
-
-/* =====================================
-   TÍTULO REDES
-===================================== */
-
+/* título entre dos líneas doradas */
 .titulo-redes{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:14px;
 
     font-family:'Cormorant Garamond',Georgia,serif;
 
+    font-style:italic;
+
+    font-weight:600;
+
+    font-size:1.55rem;
+
     color:var(--crema);
 
-    text-align:center;
+    text-shadow:0 2px 10px rgba(20,4,4,.7);
 
-    font-size:1.25rem;
-
-    margin-bottom:12px;
-
-    text-shadow:
-
-        0 2px 7px
-
-        rgba(0,0,0,.5);
+    margin-bottom:10px;
 
 }
 
+.titulo-redes::before,
+.titulo-redes::after{
 
-/* =====================================
-   GRID 2 x 2
-===================================== */
+    content:"";
+
+    width:46px;
+
+    height:1px;
+
+    background:rgba(226,196,143,.7);
+
+}
 
 .redes-grid{
 
-    position:relative;
-
-    z-index:8;
-
-    width:100%;
-
-    max-width:420px;
-
-    margin:auto;
-
     display:grid;
 
-    grid-template-columns:repeat(2,1fr);
+    grid-template-columns:repeat(4, minmax(0, 1fr));
 
-    gap:12px;
+    gap:8px;
+
+    max-width:400px;
+
+    margin:0 auto;
 
 }
-
-
-/* =====================================
-   TARJETAS
-===================================== */
 
 .red-social{
 
@@ -581,68 +501,21 @@ h1{
 
     align-items:center;
 
-    justify-content:center;
+    gap:7px;
 
-    min-height:85px;
-
-    background:var(--papel);
-
-    border-radius:15px;
-
-    overflow:hidden;
+    padding:4px 0;
 
     text-decoration:none;
 
-    color:var(--texto);
-
-    border:1px solid rgba(183,138,82,.35);
-
-    box-shadow:
-
-        0 8px 18px
-
-        rgba(0,0,0,.20);
-
-    transition:.3s ease;
+    border-radius:6px;
 
 }
-
-
-.red-social:hover{
-
-    transform:translateY(-4px);
-
-    box-shadow:
-
-        0 12px 25px
-
-        rgba(0,0,0,.28);
-
-    border-color:var(--dorado);
-
-}
-
-
-.red-social:active{
-
-    transform:scale(.97);
-
-}
-
-
-/* =====================================
-   CONTENEDOR DEL ICONO
-===================================== */
 
 .red-social-icono{
 
-    width:42px;
+    width:56px;
 
-    height:42px;
-
-    border-radius:50%;
-
-    background:var(--verde-olivo);
+    height:56px;
 
     display:flex;
 
@@ -650,54 +523,63 @@ h1{
 
     justify-content:center;
 
-    overflow:hidden;
+    border-radius:50%;
 
-    margin-bottom:7px;
+    background:var(--papel);
 
-    flex-shrink:0;
+    box-shadow:
+        inset 0 0 0 3px var(--papel),
+        inset 0 0 0 4px rgba(183,138,82,.5),
+        0 10px 20px -10px rgba(10,0,0,.8);
+
+    transition:box-shadow .25s ease;
 
 }
 
-
-/* =====================================
-   IMÁGENES DE REDES
-===================================== */
-
 .red-social-icono img{
 
-    width:100%;
+    width:30px;
 
-    height:100%;
+    height:30px;
 
     object-fit:contain;
-
-    object-position:center;
 
     display:block;
 
 }
 
-
-/* =====================================
-   TEXTO DE LA TARJETA
-===================================== */
-
-.red-social-info{
-
-    text-align:center;
-
-}
-
-
-.red-social-info h3{
+.red-social-nombre{
 
     font-family:'Cormorant Garamond',Georgia,serif;
 
-    color:var(--verde-olivo);
+    font-style:italic;
 
-    font-size:1rem;
+    font-weight:600;
 
-    letter-spacing:.3px;
+    font-size:1.02rem;
+
+    color:var(--crema);
+
+    text-shadow:0 1px 8px rgba(20,4,4,.8);
+
+}
+
+@media (hover:hover){
+
+    .red-social:hover .red-social-icono{
+
+        box-shadow:
+            inset 0 0 0 3px var(--papel),
+            inset 0 0 0 4px rgba(183,138,82,.9),
+            0 14px 24px -10px rgba(10,0,0,.9);
+
+    }
+
+    .red-social:hover .red-social-nombre{
+
+        color:var(--dorado-claro);
+
+    }
 
 }
 
@@ -706,450 +588,21 @@ h1{
    CELULARES PEQUEÑOS
 ===================================== */
 
-@media(max-width:380px){
+@media (max-width:360px){
 
-    .home{
+    .franja{
 
-        min-height:700px;
+        height:28px;
 
-        padding-bottom:30px;
-
-    }
-
-
-    .fondo{
-
-        height:600px;
-
-        background-position:center center;
+        background-size:20px 20px;
 
     }
 
+    .btn-idioma{
 
-    .rectangulo-superior{
-
-        height:100px;
-
-    }
-
-
-    .rectangulo-inferior{
-
-        top:500px;
-
-        height:calc(100% - 500px);
-
-        min-height:500px;
+        font-size:1.55rem;
 
     }
-
-
-    /* =============================
-       LOGO
-    ============================= */
-
-    .logo{
-
-        width:145px;
-
-        top:10px;
-
-    }
-
-
-    /* =============================
-       BIENVENIDO
-    ============================= */
-
-    h1{
-
-        top:220px;
-
-        font-size:1.7rem;
-
-    }
-
-
-    /* =============================
-       DECORACIÓN BIENVENIDO
-    ============================= */
-
-    .decoracion{
-
-        top:220px;
-
-    }
-
-
-    .decoracion::before,
-    .decoracion::after{
-
-        width:32px;
-
-    }
-
-
-    /* =============================
-       BOTONES
-    ============================= */
-
-    .idiomas{
-
-        top:285px;
-
-    }
-
-
-    .btn{
-
-        max-width:300px;
-
-        height:45px;
-
-        font-size:13px;
-
-    }
-
-
-    .contenido{
-
-        height:600px;
-
-    }
-
-
-    /* =============================
-       TEXTO INFERIOR
-    ============================= */
-
-    .detalle{
-
-        top:520px;
-
-        font-size:8px;
-
-    }
-
-
-    /* =============================
-       REDES
-    ============================= */
-
-    .redes{
-
-        top:570px;
-
-        padding:0 15px;
-
-    }
-
-
-    .titulo-redes{
-
-        font-size:1.05rem;
-
-        margin-bottom:8px;
-
-    }
-
-
-    .redes-grid{
-
-        gap:8px;
-
-    }
-
-
-    .red-social{
-
-        min-height:70px;
-
-        border-radius:12px;
-
-    }
-
-
-    .red-social-icono{
-
-        width:32px;
-
-        height:32px;
-
-        margin-bottom:4px;
-
-    }
-
-
-    .red-social-info h3{
-
-        font-size:.85rem;
-
-    }
-
-}
-
-
-/* =====================================
-   CELULARES NORMALES
-===================================== */
-
-@media(min-width:381px) and (max-width:600px){
-
-    .home{
-
-        min-height:760px;
-
-        padding-bottom:35px;
-
-    }
-
-
-    .fondo{
-
-        height:650px;
-
-        background-position:center center;
-
-    }
-
-
-    .rectangulo-superior{
-
-        height:135px;
-
-    }
-
-
-    .rectangulo-inferior{
-
-        top:520px;
-
-        height:calc(100% - 520px);
-
-        min-height:500px;
-
-    }
-
-
-    /* =============================
-       LOGO
-    ============================= */
-
-    .logo{
-
-        width:170px;
-
-        top:5px;
-
-    }
-
-
-    /* =============================
-       BIENVENIDO
-    ============================= */
-
-    h1{
-
-        top:215px;
-
-        font-size:1.9rem;
-
-    }
-
-
-    /* =============================
-       DECORACIÓN BIENVENIDO
-    ============================= */
-
-    .decoracion{
-
-        top:255px;
-
-    }
-
-
-    /* =============================
-       BOTONES
-    ============================= */
-
-    .idiomas{
-
-        top:290px;
-
-    }
-
-
-    .btn{
-
-        height:47px;
-
-    }
-
-
-    .contenido{
-
-        height:650px;
-
-    }
-
-
-    /* =============================
-       TEXTO INFERIOR
-    ============================= */
-
-    .detalle{
-
-        top:555px;
-
-    }
-
-
-    /* =============================
-       REDES
-    ============================= */
-
-    .redes{
-
-        top:615px;
-
-        padding:0 20px;
-
-    }
-
-}
-
-
-/* =====================================
-   TABLETS / PC
-===================================== */
-
-@media(min-width:601px){
-
-    .home{
-
-        min-height:800px;
-
-        padding-bottom:40px;
-
-    }
-
-
-    .fondo{
-
-        height:700px;
-
-    }
-
-
-    .rectangulo-superior{
-
-        height:135px;
-
-    }
-
-
-    .rectangulo-inferior{
-
-        top:520px;
-
-        height:calc(100% - 520px);
-
-        min-height:500px;
-
-    }
-
-
-    /* =============================
-       LOGO
-    ============================= */
-
-    .logo{
-
-        width:185px;
-
-        top:15px;
-
-    }
-
-
-    /* =============================
-       BIENVENIDO
-    ============================= */
-
-    h1{
-
-        top:280px;
-
-        font-size:2.3rem;
-
-    }
-
-
-    /* =============================
-       DECORACIÓN BIENVENIDO
-===================================== */
-
-    .decoracion{
-
-        top:330px;
-
-    }
-
-
-    .decoracion::before,
-    .decoracion::after{
-
-        width:38px;
-
-    }
-
-
-    /* =============================
-       BOTONES
-    ============================= */
-
-    .idiomas{
-
-        top:355px;
-
-    }
-
-
-    .btn{
-
-        max-width:360px;
-
-        height:52px;
-
-        font-size:15px;
-
-    }
-
-
-    /* =============================
-       REDES
-    ============================= */
-
-    .redes{
-
-        top:625px;
-
-    }
-
-
-    .titulo-redes{
-
-        font-size:1.4rem;
-
-    }
-
-
-    .red-social{
-
-        min-height:100px;
-
-    }
-
 
     .red-social-icono{
 
@@ -1159,14 +612,17 @@ h1{
 
     }
 
+    .red-social-icono img{
 
-    /* =============================
-       TEXTO INFERIOR
-===================================== */
+        width:26px;
 
-    .detalle{
+        height:26px;
 
-        top:600px;
+    }
+
+    .red-social-nombre{
+
+        font-size:.92rem;
 
     }
 
@@ -1174,104 +630,113 @@ h1{
 
 
 /* =====================================
-   TIPOGRAFÍA DE LA CARTA
-   Cormorant Garamond itálica en títulos
-   (se ve más pequeña que Playfair, por eso
-   los tamaños son un poco mayores)
+   TABLET Y PC
 ===================================== */
 
-h1,
-.titulo-redes,
-.red-social-info h3{
+@media (min-width:600px){
 
-    font-style:italic;
+    .idiomas{
 
-    font-weight:600;
+        grid-template-columns:1fr 1fr;
 
-}
+        gap:16px;
 
-h1{ font-size:2.6rem; }
+    }
 
-.titulo-redes{ font-size:1.6rem; }
+    .bienvenida{
 
-.red-social-info h3{ font-size:1.2rem; }
+        max-width:560px;
 
-@media(max-width:380px){
-
-    h1{ font-size:2.2rem; }
-
-    .titulo-redes{ font-size:1.4rem; }
+    }
 
 }
 
-@media(min-width:381px) and (max-width:600px){
+@media (min-width:900px){
 
-    h1{ font-size:2.5rem; }
+    .franja{
 
-}
+        height:44px;
 
-@media(min-width:601px){
+        border-width:5px;
 
-    h1{ font-size:3rem; }
+        background-size:34px 34px;
 
-    .titulo-redes{ font-size:1.8rem; }
+    }
 
-}
+    .bienvenida{
 
+        max-width:600px;
 
-/* =====================================
-   CONTRAPORTADA EN TODA LA PÁGINA
-   La imagen queda fija y cubre toda la
-   pantalla (también al bajar); ya no se
-   usan los rectángulos cafés.
-===================================== */
+    }
 
-html,
-body,
-.home{
+    .btn{
 
-    background-color:#761f1e;
+        padding:16px 22px 18px;
 
-}
+    }
 
-.fondo{
+    .btn-idioma{
 
-    position:fixed;
+        font-size:2rem;
 
-    top:0;
+    }
 
-    left:0;
+    .titulo-redes{
 
-    width:100%;
+        font-size:1.75rem;
 
-    height:100vh;
-
-    height:100lvh;
-
-    background-position:center center;
-
-}
-
-.rectangulo-superior,
-.rectangulo-inferior{
-
-    display:none;
-
-}
-
-
-/* =====================================
-   PANTALLAS GRANDES (TABLET Y PC)
-   Redes sociales en una sola fila
-===================================== */
-
-@media(min-width:700px){
+    }
 
     .redes-grid{
 
-        grid-template-columns:repeat(4,1fr);
+        max-width:460px;
 
-        max-width:640px;
+        gap:14px;
+
+    }
+
+    .red-social-icono{
+
+        width:64px;
+
+        height:64px;
+
+    }
+
+    .red-social-icono img{
+
+        width:34px;
+
+        height:34px;
+
+    }
+
+    .red-social-nombre{
+
+        font-size:1.12rem;
+
+    }
+
+}
+
+
+/* =====================================
+   MENOS MOVIMIENTO
+===================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    html{
+
+        scroll-behavior:auto;
+
+    }
+
+    .btn,
+    .btn-idioma,
+    .red-social-icono{
+
+        transition:none;
 
     }
 
