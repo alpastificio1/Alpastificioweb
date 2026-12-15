@@ -79,7 +79,7 @@ body{
 
     padding:0;
 
-    font-family:'Open Sans',sans-serif;
+    font-family:'Lora',Georgia,serif;
 
     background:var(--rectangulo-inferior);
 
@@ -130,21 +130,24 @@ body{
 
     height:620px;
 
+    /* Contraportada de la carta (última página del PDF) */
+    background-color:#761f1e;
+
     background-image:
 
         linear-gradient(
 
-            rgba(10,30,38,.45),
+            rgba(40,8,8,.30),
 
-            rgba(10,30,38,.45)
+            rgba(40,8,8,.30)
 
         ),
 
-        url("media/pasta-fondo.jpeg");
+        url("media/contraportada.jpg");
 
     background-size:cover;
 
-    background-position:center center;
+    background-position:center top;
 
     background-repeat:no-repeat;
 
@@ -361,7 +364,7 @@ h1{
 
     text-align:center;
 
-    font-family:'Playfair Display',serif;
+    font-family:'Cormorant Garamond',Georgia,serif;
 
     color:var(--crema);
 
@@ -522,7 +525,7 @@ h1{
 
 .titulo-redes{
 
-    font-family:'Playfair Display',serif;
+    font-family:'Cormorant Garamond',Georgia,serif;
 
     color:var(--crema);
 
@@ -688,7 +691,7 @@ h1{
 
 .red-social-info h3{
 
-    font-family:'Playfair Display',serif;
+    font-family:'Cormorant Garamond',Georgia,serif;
 
     color:var(--verde-olivo);
 
@@ -1164,6 +1167,111 @@ h1{
     .detalle{
 
         top:600px;
+
+    }
+
+}
+
+
+/* =====================================
+   TIPOGRAFÍA DE LA CARTA
+   Cormorant Garamond itálica en títulos
+   (se ve más pequeña que Playfair, por eso
+   los tamaños son un poco mayores)
+===================================== */
+
+h1,
+.titulo-redes,
+.red-social-info h3{
+
+    font-style:italic;
+
+    font-weight:600;
+
+}
+
+h1{ font-size:2.6rem; }
+
+.titulo-redes{ font-size:1.6rem; }
+
+.red-social-info h3{ font-size:1.2rem; }
+
+@media(max-width:380px){
+
+    h1{ font-size:2.2rem; }
+
+    .titulo-redes{ font-size:1.4rem; }
+
+}
+
+@media(min-width:381px) and (max-width:600px){
+
+    h1{ font-size:2.5rem; }
+
+}
+
+@media(min-width:601px){
+
+    h1{ font-size:3rem; }
+
+    .titulo-redes{ font-size:1.8rem; }
+
+}
+
+
+/* =====================================
+   CONTRAPORTADA EN TODA LA PÁGINA
+   La imagen queda fija y cubre toda la
+   pantalla (también al bajar); ya no se
+   usan los rectángulos cafés.
+===================================== */
+
+html,
+body,
+.home{
+
+    background-color:#761f1e;
+
+}
+
+.fondo{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100vh;
+
+    height:100lvh;
+
+    background-position:center center;
+
+}
+
+.rectangulo-superior,
+.rectangulo-inferior{
+
+    display:none;
+
+}
+
+
+/* =====================================
+   PANTALLAS GRANDES (TABLET Y PC)
+   Redes sociales en una sola fila
+===================================== */
+
+@media(min-width:700px){
+
+    .redes-grid{
+
+        grid-template-columns:repeat(4,1fr);
+
+        max-width:640px;
 
     }
 

@@ -60,4 +60,11 @@
             ocultar(imagen);
         }
     });
+
+    /* Cuando terminan de cargar las letras (Lora,
+       Cormorant) el texto cambia de tamaño: se
+       recalcula la altura de las tarjetas */
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(recalcularAlturas);
+    }
 })();

@@ -40,7 +40,7 @@ html{
 
 body{
 
-    font-family:'Open Sans',sans-serif;
+    font-family:'Lora',Georgia,serif;
 
     background:#ece7dc;
 
@@ -107,7 +107,7 @@ body{
 
 .header h1{
 
-    font-family:'Playfair Display',serif;
+    font-family:'Cormorant Garamond',Georgia,serif;
 
     color:#FFF7EB;
 
@@ -442,7 +442,7 @@ body{
 
 .card-info h2{
 
-    font-family:'Playfair Display',serif;
+    font-family:'Cormorant Garamond',Georgia,serif;
 
     font-size:2rem;
 
@@ -537,8 +537,304 @@ body{
 
     .card-info h2{
 
-        font-size:1.7rem;
+        font-size:2.1rem;
 
     }
 
+}
+
+
+/* ===========================
+   TIPOGRAFÍA DE LA CARTA
+   Títulos en Cormorant Garamond itálica
+=========================== */
+
+.header h1,
+.card-info h2{
+
+    font-style:italic;
+
+    font-weight:600;
+
+    letter-spacing:0;
+
+    line-height:1.05;
+
+    text-transform:lowercase;
+
+}
+
+.header h1::first-letter,
+.card-info h2::first-letter{
+
+    text-transform:uppercase;
+
+}
+
+.header h1{
+
+    font-size:2.8rem;
+
+}
+
+.card-info h2{
+
+    font-size:2.3rem;
+
+}
+
+@media (max-width:480px){
+
+    .header h1{
+
+        font-size:2.5rem;
+
+    }
+
+    .card-info h2{
+
+        font-size:2.1rem;
+
+    }
+
+}
+
+
+/* ===========================
+   FRANJAS VERDES (COMO EN LA CARTA)
+   Y PANTALLAS GRANDES (TABLET Y PC)
+=========================== */
+
+html,
+body{
+
+    background:#32470C;
+
+}
+
+body{
+
+    padding:0 8px;
+
+}
+
+.menu-container{
+
+    background:#ece7dc;
+
+    min-height:100vh;
+
+}
+
+@media (min-width:700px){
+
+    body{
+
+        padding:0 6vw;
+
+    }
+
+    .menu-container{
+
+        max-width:1200px;
+
+        padding:0 32px 18px;
+
+    }
+
+    .header{
+
+        border-radius:0 0 24px 24px;
+
+    }
+
+    .categories{
+
+        display:grid;
+
+        grid-template-columns:repeat(2,minmax(0,1fr));
+
+        gap:26px;
+
+    }
+
+    /* Categorías sin foto: texto centrado en la tarjeta */
+    .card:has(img.sin-foto){
+
+        display:flex;
+
+        flex-direction:column;
+
+        justify-content:center;
+
+    }
+
+}
+
+@media (min-width:1024px){
+
+    .menu-container{
+
+        padding:0 44px 18px;
+
+    }
+
+    .categories{
+
+        grid-template-columns:repeat(3,minmax(0,1fr));
+
+    }
+
+}
+
+
+/* ===========================
+   TARJETAS DE CATEGORÍA — ESTILO CARTA IMPRESA
+   Papel cálido, filete dorado interior y foto
+   enmarcada. (Foto, nombre y descripción igual.)
+=========================== */
+
+.card{
+
+    background:#FFFDF8;
+
+    border:1px solid rgba(58,43,34,.13);
+
+    border-radius:6px;
+
+    box-shadow:
+        inset 0 0 0 5px #FFFDF8,
+        inset 0 0 0 6px rgba(183,138,82,.38),
+        0 1px 2px rgba(58,43,34,.06),
+        0 14px 28px -18px rgba(58,43,34,.45);
+
+    transition:box-shadow .3s ease, border-color .3s ease;
+
+}
+
+.card:hover{
+
+    transform:none;
+
+}
+
+@media (hover:hover){
+
+    .card:hover{
+
+        border-color:rgba(183,138,82,.6);
+
+        box-shadow:
+            inset 0 0 0 5px #FFFDF8,
+            inset 0 0 0 6px rgba(183,138,82,.38),
+            0 1px 2px rgba(58,43,34,.08),
+            0 22px 38px -18px rgba(58,43,34,.55);
+
+    }
+
+    .card:hover img{
+
+        filter:saturate(1.08) brightness(1.03);
+
+    }
+
+}
+
+.categories .card img{
+
+    width:calc(100% - 20px);
+
+    margin:10px 10px 0;
+
+    border-radius:3px;
+
+    transition:filter .3s ease;
+
+}
+
+.card-info{
+
+    padding:18px 22px 22px;
+
+}
+
+.card-info h2{
+
+    color:var(--madera);
+
+    margin-bottom:0;
+
+}
+
+/* Filete dorado bajo el nombre */
+.card-info h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:40px;
+
+    height:1px;
+
+    margin:10px auto 12px;
+
+    background:#B78A52;
+
+}
+
+.card-info p{
+
+    color:#6E6255;
+
+}
+
+.card:focus-visible{
+
+    outline:2px solid #B78A52;
+
+    outline-offset:3px;
+
+}
+
+@media (max-width:480px){
+
+    .categories .card img{
+
+        width:calc(100% - 16px);
+
+        margin:8px 8px 0;
+
+    }
+
+}
+
+@media (prefers-reduced-motion:reduce){
+
+    .card,
+    .categories .card img{
+
+        transition:none;
+
+    }
+
+}
+
+/* ======================================
+ENCABEZADO — FRANJA DE MANTEL DE LA CARTA
+Dos líneas terracota con una hilera de
+rombos, como la franja de la carta impresa.
+Se dibuja en el borde inferior del encabezado,
+así no cambia el espacio interior.
+====================================== */
+
+.header {
+    border-bottom: 24px solid transparent;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+    background:
+        linear-gradient(#C4673F, #C4673F) left bottom 21px / 100% 3px no-repeat border-box,
+        linear-gradient(#C4673F, #C4673F) left bottom / 100% 3px no-repeat border-box,
+        conic-gradient(from 45deg, #5E3D2C 25%, #3A2B22 0 50%, #5E3D2C 0 75%, #3A2B22 0) left bottom 3px / 18px 18px repeat-x border-box,
+        linear-gradient(var(--madera), var(--madera)) padding-box;
 }
