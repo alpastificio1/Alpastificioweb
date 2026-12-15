@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" sizes="32x32" href="../media/icono-32.png">
+    <link rel="apple-touch-icon" href="../media/icono-180.png">
     <title>Al Pastificio | Coffee</title>
     <link rel="stylesheet" href="../css/categoria.css?v=6">
     <link
@@ -21,7 +25,7 @@
 
 <header class="header">
     <img
-        src="../media/logo-al-pastificio.png"
+        src="../media/logo-al-pastificio.webp" data-respaldo="../media/logo-al-pastificio.png"
         class="logo"
         alt="Al Pastificio"
     >
@@ -40,8 +44,8 @@
 
 
 <section class="category-hero">
-    <img
-        src="../media/categorias/cafes.jpeg"
+    <img fetchpriority="high"
+        src="../media/categorias/cafes.webp"
         alt="Coffee"
         class="category-image"
     >
@@ -443,7 +447,7 @@
         <!-- FRONT -->
         <div class="product-face product-front">
             <img
-                src="../media/fotos platos/cafe-tinto.jpeg"
+                src="../media/fotos platos/cafe-tinto.webp"
                 loading="lazy"
                 decoding="async"
                 alt="Tinto"
@@ -469,7 +473,7 @@
         <div class="product-face product-back">
             <div class="product-back-image">
                 <img
-                    src="../media/fotos platos/cafe-tinto.jpeg"
+                    src="../media/fotos platos/cafe-tinto.webp"
                     loading="lazy"
                     decoding="async"
                     alt="Tinto complete"
@@ -646,7 +650,7 @@
 
 <footer class="footer">
     <img
-        src="../media/logo.png"
+        src="../media/logo-pie.webp" data-respaldo="../media/logo.png"
         loading="lazy"
         decoding="async"
         class="footer-logo"
@@ -739,7 +743,7 @@ document.querySelectorAll('.product').forEach(function(card) {
 </script>
 
 
-<script src="../js/imagenes.js?v=2"></script>
+<script src="../js/imagenes.js?v=3"></script>
 
 </body>
 </html>

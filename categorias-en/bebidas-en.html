@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" sizes="32x32" href="../media/icono-32.png">
+    <link rel="apple-touch-icon" href="../media/icono-180.png">
     <title>Al Pastificio | Drinks</title>
     <link rel="stylesheet" href="../css/categoria.css?v=6">
     <link
@@ -19,7 +23,7 @@
 
 <header class="header">
     <img
-        src="../media/logo-al-pastificio.png"
+        src="../media/logo-al-pastificio.webp" data-respaldo="../media/logo-al-pastificio.png"
         class="logo"
         alt="Al Pastificio"
     >
@@ -36,8 +40,8 @@
      ====================================== -->
 
 <section class="category-hero">
-    <img
-        src="../media/categorias/bebidas.jpeg"
+    <img fetchpriority="high"
+        src="../media/categorias/bebidas.webp"
         alt="Drinks"
         class="category-image"
     >
@@ -155,7 +159,7 @@
 
 <div class="product product-limonada-coco">
     <img
-        src="../media/fotos platos/limonada-de-coco.jpeg"
+        src="../media/fotos platos/limonada-de-coco.webp"
         loading="lazy"
         decoding="async"
         alt="Coconut Lemonade"
@@ -180,7 +184,7 @@
 
 <div class="product product-limonada-natural">
     <img
-        src="../media/fotos platos/limonada-natural.jpeg"
+        src="../media/fotos platos/limonada-natural.webp"
         loading="lazy"
         decoding="async"
         alt="Natural Lemonade"
@@ -205,7 +209,7 @@
 
 <div class="product product-limonada-hierbabuena">
     <img
-        src="../media/fotos platos/limonada-hierba-buena.jpeg"
+        src="../media/fotos platos/limonada-hierba-buena.webp"
         loading="lazy"
         decoding="async"
         alt="Mint Lemonade"
@@ -255,7 +259,7 @@
 
 <div class="product product-jugo-mango">
     <img
-        src="../media/fotos platos/jugo-mango-en-agua.jpeg"
+        src="../media/fotos platos/jugo-mango-en-agua.webp"
         loading="lazy"
         decoding="async"
         alt="Mango Juice"
@@ -276,7 +280,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-jugo-mango',
-                    '../media/fotos platos/jugo-mango-en-agua.jpeg',
+                    '../media/fotos platos/jugo-mango-en-agua.webp',
                     '$10.000',
                     'Juice prepared with mango pulp, light texture and naturally sweet flavor. Its tropical notes and freshness make this drink a simple and refreshing option.',
                     this
@@ -353,7 +357,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-jugo-mora',
-                    '../media/fotos platos/jugo-mora-en-leche.jpeg',
+                    '../media/fotos platos/jugo-mora-en-leche.webp',
                     '$12.000',
                     'Blackberry pulp and milk are combined in a creamy drink, with intense fruity character and delicate notes between sweet and acidic. A smooth and refreshing preparation, with an enveloping texture.',
                     this
@@ -415,7 +419,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-jugo-fresa',
-                    '../media/fotos platos/jugo-fresa-en-leche.jpeg',
+                    '../media/fotos platos/jugo-fresa-en-leche.webp',
                     '$12.000',
                     'Strawberry pulp mixed with milk until reaching a creamy and silky texture. Its delicate sweetness and fruity notes give rise to a smooth, balanced and pleasantly aromatic drink.',
                     this
@@ -576,7 +580,7 @@
 
 <div class="product product-gaseosas-oscuras">
     <img
-        src="../media/fotos platos/gaseosas-coca-cola.jpeg"
+        src="../media/fotos platos/gaseosas-coca-cola.webp"
         loading="lazy"
         decoding="async"
         alt="Dark Sodas"
@@ -674,7 +678,7 @@
 
 <div class="product product-botella-agua">
     <img
-        src="../media/fotos platos/agua-con-gas.jpeg"
+        src="../media/fotos platos/agua-con-gas.webp"
         loading="lazy"
         decoding="async"
         alt="Cristal Water"
@@ -695,7 +699,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-botella-agua',
-                    '../media/fotos platos/agua-con-gas.jpeg',
+                    '../media/fotos platos/agua-con-gas.webp',
                     '$7.000',
                     'Mineralized water with delicate bubbles, clean and refreshing profile. A light and elegant option to accompany the gastronomic experience.',
                     this
@@ -710,7 +714,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-botella-agua',
-                    '../media/fotos platos/agua-sin-gas.jpeg',
+                    '../media/fotos platos/agua-sin-gas.webp',
                     '$6.000',
                     'Water with clean and refreshing taste, ideal to accompany dishes and enjoy a balanced gastronomic experience.',
                     this
@@ -737,7 +741,7 @@
 
 <footer class="footer">
     <img
-        src="../media/logo.png"
+        src="../media/logo-pie.webp" data-respaldo="../media/logo.png"
         loading="lazy"
         decoding="async"
         class="footer-logo"
@@ -830,7 +834,7 @@ function cambiarImagen(
 }
 </script>
 
-<script src="../js/imagenes.js?v=2"></script>
+<script src="../js/imagenes.js?v=3"></script>
 
 </body>
 </html>

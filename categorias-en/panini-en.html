@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" sizes="32x32" href="../media/icono-32.png">
+    <link rel="apple-touch-icon" href="../media/icono-180.png">
 <title>Al Pastificio | Panini</title>
 <link rel="stylesheet" href="../css/categoria.css?v=6">
 <link
@@ -21,7 +25,7 @@
 
 <header class="header">
     <img
-        src="../media/logo-al-pastificio.png"
+        src="../media/logo-al-pastificio.webp" data-respaldo="../media/logo-al-pastificio.png"
         class="logo"
         alt="Al Pastificio"
     >
@@ -40,8 +44,8 @@
 
 
 <section class="category-hero">
-    <img
-        src="../media/categorias/panini.jpeg"
+    <img fetchpriority="high"
+        src="../media/categorias/panini.webp"
         alt="Panini"
         class="category-image"
     >
@@ -134,7 +138,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-panino-hawaiano',
-                    '../media/fotos platos/panino-hawaiano-gratinado.jpeg',
+                    '../media/fotos platos/panino-hawaiano-gratinado.webp',
                     '$35.000 + $10.000',
                     'Artisan bread with ham, pineapple, bacon, mozzarella cheese and mayonnaise. A tropical combination where sweet and savory meet in perfect balance. Baked au gratin with heavy cream and mozzarella cheese, adding an exquisite texture and an even more special flavor to every bite.',
                     this
@@ -284,7 +288,7 @@
 <div class="product product-panino-parma">
 
     <img
-        src="../media/fotos platos/panino-parma.jpeg"
+        src="../media/fotos platos/panino-parma.webp"
         loading="lazy"
         decoding="async"
         alt="Panino Parma"
@@ -305,7 +309,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-panino-parma',
-                    '../media/fotos platos/panino-parma.jpeg',
+                    '../media/fotos platos/panino-parma.webp',
                     '$36.000',
                     'Artisan bread with smoked ham, serrano ham, mozzarella cheese, Dutch cheese and mayonnaise, which adds a creamy texture and an intense flavor.',
                     this
@@ -346,7 +350,7 @@
 <div class="product product-panino-calabria">
 
     <img
-        src="../media/fotos platos/panino-calabria.jpeg"
+        src="../media/fotos platos/panino-calabria.webp"
         loading="lazy"
         decoding="async"
         alt="Panino Calabria"
@@ -367,7 +371,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-panino-calabria',
-                    '../media/fotos platos/panino-calabria.jpeg',
+                    '../media/fotos platos/panino-calabria.webp',
                     '$37.000',
                     'Artisan bread with salami, bocconcini, sun-dried tomatoes, arugula and mayonnaise. A combination of intense flavors from southern Italy.',
                     this
@@ -471,7 +475,7 @@
 
 <footer class="footer">
     <img
-        src="../media/logo.png"
+        src="../media/logo-pie.webp" data-respaldo="../media/logo.png"
         loading="lazy"
         decoding="async"
         class="footer-logo"
@@ -567,7 +571,7 @@ function cambiarImagen(
 </script>
 
 
-<script src="../js/imagenes.js?v=2"></script>
+<script src="../js/imagenes.js?v=3"></script>
 
 </body>
 </html>

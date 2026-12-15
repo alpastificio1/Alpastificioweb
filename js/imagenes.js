@@ -1,13 +1,17 @@
 /* ======================================
-   FOTOS QUE TODAVÍA NO EXISTEN
+   FOTOS LIVIANAS (WEBP) CON RESPALDO
 
-   Si una foto no se encuentra en la carpeta
-   media, no se muestra (ni icono roto ni otra
-   foto en su lugar): la imagen recibe la clase
-   "sin-foto" y la tarjeta se ve solo con texto.
+   Las fotos se piden en formato .webp, que
+   pesa casi la mitad. Si una foto .webp no
+   existe, se prueba automáticamente la misma
+   foto en .jpeg (o la indicada en
+   data-respaldo). Así, si subes una foto
+   nueva como .jpeg, también se mostrará.
 
-   Cuando subas la foto con el nombre que aparece
-   en el src, se mostrará automáticamente.
+   Si tampoco existe, no se muestra (ni icono
+   roto ni otra foto en su lugar): la imagen
+   recibe la clase "sin-foto" y la tarjeta se
+   ve solo con texto.
    ====================================== */
 
 (function () {
@@ -44,9 +48,36 @@
         }
     }
 
+    /* Devuelve la versión de respaldo de una foto,
+       o null si ya no hay otra que probar */
+    function respaldo(imagen) {
+        var actual = imagen.getAttribute('src') || '';
+        var indicado = imagen.getAttribute('data-respaldo');
+
+        if (indicado && actual !== indicado) {
+            return indicado;
+        }
+
+        if (/\.webp$/i.test(actual)) {
+            return actual.replace(/\.webp$/i, '.jpeg');
+        }
+
+        return null;
+    }
+
+    function fallo(imagen) {
+        var otra = respaldo(imagen);
+
+        if (otra) {
+            imagen.setAttribute('src', otra);
+        } else {
+            ocultar(imagen);
+        }
+    }
+
     imagenes.forEach(function (imagen) {
         imagen.addEventListener('error', function () {
-            ocultar(imagen);
+            fallo(imagen);
         });
 
         /* Al cambiar de opción (bebidas, panini...) la
@@ -57,7 +88,7 @@
 
         /* La imagen pudo fallar antes de que cargara este script */
         if (imagen.complete && imagen.naturalWidth === 0 && imagen.getAttribute('src')) {
-            ocultar(imagen);
+            fallo(imagen);
         }
     });
 

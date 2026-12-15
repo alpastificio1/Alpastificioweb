@@ -3,6 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" sizes="32x32" href="../media/icono-32.png">
+    <link rel="apple-touch-icon" href="../media/icono-180.png">
     <title>Al Pastificio | Bebidas Alcohólicas</title>
     <link rel="stylesheet" href="../css/categoria.css?v=6">
     <link
@@ -19,7 +23,7 @@
 
 <header class="header">
     <img
-        src="../media/logo-al-pastificio.png"
+        src="../media/logo-al-pastificio.webp" data-respaldo="../media/logo-al-pastificio.png"
         class="logo"
         alt="Al Pastificio"
     >
@@ -36,8 +40,8 @@
 ================================== -->
 
 <section class="category-hero">
-    <img
-        src="../media/categorias/bebidas-alcoholicas.jpeg"
+    <img fetchpriority="high"
+        src="../media/categorias/bebidas-alcoholicas.webp"
         alt="Bebidas Alcohólicas"
         class="category-image"
     >
@@ -87,7 +91,7 @@
 
 <div class="product product-cervezas-importadas">
     <img
-        src="../media/fotos platos/cervezas-importadas.jpeg"
+        src="../media/fotos platos/cervezas-importadas.webp"
         loading="lazy"
         decoding="async"
         alt="Cervezas Importadas"
@@ -107,7 +111,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-cervezas-importadas',
-                    '../media/fotos platos/cervezas-importadas.jpeg',
+                    '../media/fotos platos/cervezas-importadas.webp',
                     '$12.000',
                     'Selección de cervezas importadas de carácter refrescante y equilibrado, disponibles en Corona y Stella Artois. Ideales para acompañar nuestras preparaciones.',
                     this
@@ -122,7 +126,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-cervezas-importadas',
-                    '../media/fotos platos/cervezas-importadas.jpeg',
+                    '../media/fotos platos/cervezas-importadas.webp',
                     '$12.000',
                     'Selección de cervezas importadas de carácter refrescante y equilibrado, disponibles en Corona y Stella Artois. Ideales para acompañar nuestras preparaciones.',
                     this
@@ -147,7 +151,7 @@
 
 <div class="product product-cervezas-nacionales">
     <img
-        src="../media/fotos platos/cervezas-nacionales.jpeg"
+        src="../media/fotos platos/cervezas-nacionales.webp"
         loading="lazy"
         decoding="async"
         alt="Cervezas Nacionales"
@@ -167,7 +171,7 @@
                 class="option-button active"
                 onclick="cambiarImagen(
                     'imagen-cervezas-nacionales',
-                    '../media/fotos platos/cervezas-nacionales.jpeg',
+                    '../media/fotos platos/cervezas-nacionales.webp',
                     '$9.000',
                     'Selección de cervezas colombianas refrescantes y ligeras, disponibles en Club Colombia, Águila Light y Poker, perfectas para acompañar la mesa.',
                     this
@@ -182,7 +186,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-cervezas-nacionales',
-                    '../media/fotos platos/cervezas-nacionales.jpeg',
+                    '../media/fotos platos/cervezas-nacionales.webp',
                     '$9.000',
                     'Selección de cervezas colombianas refrescantes y ligeras, disponibles en Club Colombia, Águila Light y Poker, perfectas para acompañar la mesa.',
                     this
@@ -197,7 +201,7 @@
                 class="option-button"
                 onclick="cambiarImagen(
                     'imagen-cervezas-nacionales',
-                    '../media/fotos platos/cervezas-nacionales.jpeg',
+                    '../media/fotos platos/cervezas-nacionales.webp',
                     '$9.000',
                     'Selección de cervezas colombianas refrescantes y ligeras, disponibles en Club Colombia, Águila Light y Poker, perfectas para acompañar la mesa.',
                     this
@@ -448,7 +452,7 @@
 
 <footer class="footer">
     <img
-        src="../media/logo.png"
+        src="../media/logo-pie.webp" data-respaldo="../media/logo.png"
         loading="lazy"
         decoding="async"
         class="footer-logo"
@@ -531,7 +535,7 @@ function cambiarImagen(
 }
 </script>
 
-<script src="../js/imagenes.js?v=2"></script>
+<script src="../js/imagenes.js?v=3"></script>
 
 </body>
 </html>
