@@ -1,0 +1,337 @@
+{
+ "queso-burrata.jpeg": {
+  "temp": 4,
+  "tinte": 2,
+  "exposicion": -0.08,
+  "contraste": 25,
+  "luces": -30,
+  "sombras": 6,
+  "blancos": 10,
+  "negros": -16,
+  "textura": 14,
+  "claridad": 10,
+  "intensidad": 12,
+  "saturacion": 0,
+  "vineta": -10,
+  "hsl": {
+   "rojo": [
+    -4,
+    8,
+    -6
+   ],
+   "naranja": [
+    -10,
+    4,
+    -6
+   ],
+   "amarillo": [
+    -8,
+    -14,
+    0
+   ],
+   "verde": [
+    8,
+    10,
+    -8
+   ]
+  }
+ },
+ "entradas.jpeg": {
+  "temp": 4,
+  "tinte": 2,
+  "exposicion": -0.08,
+  "contraste": 25,
+  "luces": -30,
+  "sombras": 6,
+  "blancos": 10,
+  "negros": -16,
+  "textura": 14,
+  "claridad": 10,
+  "intensidad": 12,
+  "saturacion": 0,
+  "vineta": -10,
+  "hsl": {
+   "rojo": [
+    -4,
+    8,
+    -6
+   ],
+   "naranja": [
+    -10,
+    4,
+    -6
+   ],
+   "amarillo": [
+    -8,
+    -14,
+    0
+   ],
+   "verde": [
+    8,
+    10,
+    -8
+   ]
+  }
+ },
+ "champiñones-queso-azul.jpeg": {
+  "temp": 8,
+  "tinte": -8,
+  "contraste": 18,
+  "intensidad": 10,
+  "ancho_hsl": 50,
+  "umbral_hsl": 0.05,
+  "hsl": {
+   "azul": [
+    0,
+    -75,
+    3
+   ],
+   "morado": [
+    -25,
+    -80,
+    3
+   ],
+   "magenta": [
+    0,
+    -30,
+    0
+   ]
+  }
+ },
+ "tomates-rellenos.jpeg": {
+  "temp": -14,
+  "contraste": 16,
+  "luces": -30,
+  "hsl": {
+   "naranja": [
+    -8,
+    -12,
+    -4
+   ],
+   "rojo": [
+    -3,
+    4,
+    -6
+   ]
+  }
+ },
+ "bowl-salmon.jpeg": {
+  "hsl": {
+   "amarillo": [
+    -8,
+    -22,
+    -4
+   ]
+  },
+  "contraste": 16
+ },
+ "bruschetas-mozzarella.jpeg": {
+  "luces": -38,
+  "contraste": 16,
+  "temp": 2
+ },
+ "albondigas-napolitanas.jpeg": {
+  "contraste": 18
+ },
+ "berenjenas-napolitanas.jpeg": {
+  "contraste": 16,
+  "tinte": 2
+ },
+ "pizza-burrata.jpeg": {
+  "tinte": -16,
+  "temp": 2,
+  "contraste": 18,
+  "ancho_hsl": 45,
+  "hsl": {
+   "magenta": [
+    10,
+    -45,
+    0
+   ],
+   "rojo": [
+    6,
+    -8,
+    0
+   ],
+   "amarillo": [
+    -4,
+    -18,
+    0
+   ],
+   "verde": [
+    6,
+    10,
+    -6
+   ]
+  }
+ },
+ "calzone-verona.jpeg": {
+  "hsl": {
+   "amarillo": [
+    -6,
+    -16,
+    -3
+   ]
+  },
+  "contraste": 16
+ },
+ "pizza-jamon-queso.jpeg": {
+  "temp": -4,
+  "hsl": {
+   "naranja": [
+    -6,
+    -10,
+    -4
+   ],
+   "rojo": [
+    -3,
+    4,
+    -6
+   ]
+  }
+ },
+ "pasta-4-quesos.jpeg": {
+  "temp": -8,
+  "tinte": 2,
+  "contraste": 16,
+  "hsl": {
+   "amarillo": [
+    0,
+    -12,
+    0
+   ]
+  }
+ },
+ "pasta-alfredo.jpeg": {
+  "temp": -10,
+  "contraste": 16,
+  "hsl": {
+   "naranja": [
+    0,
+    -10,
+    0
+   ],
+   "amarillo": [
+    0,
+    -8,
+    0
+   ]
+  }
+ },
+ "pasta-pesto.jpeg": {
+  "exposicion": -0.15,
+  "hsl": {
+   "verde": [
+    8,
+    16,
+    4
+   ],
+   "amarillo": [
+    10,
+    -4,
+    0
+   ]
+  },
+  "contraste": 16
+ },
+ "canelon-bolognesa.jpeg": {
+  "hsl": {
+   "naranja": [
+    -6,
+    -10,
+    -4
+   ],
+   "rojo": [
+    -3,
+    4,
+    -6
+   ]
+  }
+ },
+ "del-horno.jpeg": {
+  "hsl": {
+   "naranja": [
+    -6,
+    -10,
+    -4
+   ],
+   "rojo": [
+    -3,
+    4,
+    -6
+   ]
+  }
+ },
+ "Babybeef.jpeg": {
+  "temp": 8,
+  "tinte": -6,
+  "contraste": 16,
+  "ancho_hsl": 45,
+  "umbral_hsl": 0.06,
+  "hsl": {
+   "magenta": [
+    12,
+    -40,
+    0
+   ],
+   "morado": [
+    0,
+    -50,
+    0
+   ],
+   "rojo": [
+    4,
+    0,
+    0
+   ]
+  }
+ },
+ "mix-romano.jpeg": {
+  "temp": 8,
+  "tinte": -6,
+  "contraste": 16,
+  "ancho_hsl": 45,
+  "umbral_hsl": 0.06,
+  "hsl": {
+   "magenta": [
+    12,
+    -40,
+    0
+   ],
+   "morado": [
+    0,
+    -50,
+    0
+   ],
+   "rojo": [
+    4,
+    0,
+    0
+   ]
+  }
+ },
+ "mix-toscana.jpeg": {
+  "temp": 8,
+  "tinte": -6,
+  "contraste": 16,
+  "ancho_hsl": 45,
+  "umbral_hsl": 0.06,
+  "hsl": {
+   "magenta": [
+    12,
+    -40,
+    0
+   ],
+   "morado": [
+    0,
+    -50,
+    0
+   ],
+   "rojo": [
+    4,
+    0,
+    0
+   ]
+  }
+ }
+}

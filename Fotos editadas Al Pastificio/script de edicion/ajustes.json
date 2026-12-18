@@ -1,0 +1,2433 @@
+{
+ "fotos platos/albondigas-napolitanas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -18,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 18,
+  "intensidad": 18,
+  "temp": 0,
+  "tinte": 0
+ },
+ "fotos platos/berenjenas-napolitanas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -18,
+  "blancos": 4,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 5,
+  "temp": 6,
+  "tinte": 2
+ },
+ "fotos platos/bruschetas-mozzarella.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -38,
+  "blancos": 10,
+  "negros": -10,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 4,
+  "temp": 2,
+  "tinte": 1
+ },
+ "fotos platos/champiñones-al-ajillo.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -23,
+  "blancos": 4,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 12,
+  "temp": 7,
+  "tinte": 0
+ },
+ "fotos platos/champiñones-queso-azul.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "azul": [
+    0,
+    -75,
+    3
+   ],
+   "morado": [
+    -25,
+    -80,
+    3
+   ],
+   "magenta": [
+    0,
+    -30,
+    0
+   ]
+  },
+  "exposicion": -0.08,
+  "luces": -23,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 18,
+  "intensidad": 10,
+  "temp": 8,
+  "tinte": -8,
+  "ancho_hsl": 50,
+  "umbral_hsl": 0.05
+ },
+ "fotos platos/ensalada-capresse.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "verde": [
+    6,
+    8,
+    -6
+   ]
+  },
+  "exposicion": -0.09,
+  "luces": -18,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 14,
+  "temp": 3,
+  "tinte": 0
+ },
+ "fotos platos/queso-burrata.jpeg": {
+  "textura": 14,
+  "claridad": 10,
+  "vineta": -10,
+  "hsl": {
+   "naranja": [
+    -10,
+    4,
+    -6
+   ],
+   "rojo": [
+    -4,
+    8,
+    -6
+   ],
+   "amarillo": [
+    -8,
+    -14,
+    0
+   ],
+   "verde": [
+    8,
+    10,
+    -8
+   ]
+  },
+  "exposicion": -0.08,
+  "luces": -30,
+  "blancos": 10,
+  "negros": -16,
+  "sombras": 6,
+  "contraste": 25,
+  "intensidad": 12,
+  "temp": 4,
+  "tinte": 2,
+  "saturacion": 0
+ },
+ "fotos platos/sopa-tomate.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "luces": -19,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 9,
+  "temp": 4,
+  "tinte": 0
+ },
+ "fotos platos/tomates-rellenos.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    -12,
+    -4
+   ],
+   "rojo": [
+    -3,
+    4,
+    -6
+   ]
+  },
+  "luces": -30,
+  "blancos": 4,
+  "negros": -12,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 4,
+  "temp": -14,
+  "tinte": 0
+ },
+ "fotos platos/bowl-camarones.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -16,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -4,
+  "tinte": 0
+ },
+ "fotos platos/bowl-salmon.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -8,
+    -22,
+    -4
+   ]
+  },
+  "exposicion": -0.05,
+  "luces": -43,
+  "blancos": 4,
+  "negros": -19,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 10,
+  "temp": 1,
+  "tinte": 0
+ },
+ "fotos platos/ensalada-cesar-con-pollo.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -22,
+  "blancos": 4,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 7,
+  "temp": -2,
+  "tinte": 0
+ },
+ "fotos platos/ensalada-cesar.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.25,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 12,
+  "intensidad": 25,
+  "temp": 4,
+  "tinte": 0
+ },
+ "fotos platos/ensalada-marinera.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.05,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 14,
+  "temp": -2,
+  "tinte": 0
+ },
+ "fotos platos/ensalada-otoño-con-pollo.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": 0.08,
+  "luces": -18,
+  "blancos": 10,
+  "negros": -17,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -13,
+  "tinte": 5
+ },
+ "categorias/entradas.jpeg": {
+  "textura": 14,
+  "claridad": 10,
+  "vineta": -10,
+  "hsl": {
+   "naranja": [
+    -10,
+    4,
+    -6
+   ],
+   "rojo": [
+    -4,
+    8,
+    -6
+   ],
+   "amarillo": [
+    -8,
+    -14,
+    0
+   ],
+   "verde": [
+    8,
+    10,
+    -8
+   ]
+  },
+  "exposicion": -0.08,
+  "luces": -30,
+  "blancos": 10,
+  "negros": -16,
+  "sombras": 6,
+  "contraste": 25,
+  "intensidad": 12,
+  "temp": 4,
+  "tinte": 2,
+  "saturacion": 0
+ },
+ "categorias/ensaladas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": 0.08,
+  "luces": -18,
+  "blancos": 10,
+  "negros": -17,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -13,
+  "tinte": 5
+ },
+ "fotos platos/calzone-piemonte.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -15,
+  "blancos": 10,
+  "negros": -16,
+  "sombras": 6,
+  "contraste": 11,
+  "intensidad": 4,
+  "temp": 5,
+  "tinte": 2
+ },
+ "fotos platos/calzone-torino.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -15,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": 4,
+  "tinte": 4
+ },
+ "fotos platos/calzone-verona.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -16,
+    -3
+   ]
+  },
+  "exposicion": -0.08,
+  "luces": -38,
+  "blancos": 4,
+  "negros": -21,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 6,
+  "temp": 5,
+  "tinte": 3
+ },
+ "fotos platos/pizza-4-quesos.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {},
+  "luces": -16,
+  "blancos": 10,
+  "negros": -10,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 20,
+  "temp": 7,
+  "tinte": 0
+ },
+ "fotos platos/pizza-bari.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.05,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 19,
+  "temp": 1,
+  "tinte": 0
+ },
+ "fotos platos/pizza-burrata.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    6,
+    -8,
+    0
+   ],
+   "magenta": [
+    10,
+    -45,
+    0
+   ],
+   "amarillo": [
+    -4,
+    -18,
+    0
+   ],
+   "verde": [
+    6,
+    10,
+    -6
+   ]
+  },
+  "luces": -26,
+  "blancos": 4,
+  "negros": -22,
+  "sombras": 6,
+  "contraste": 18,
+  "intensidad": 13,
+  "temp": 2,
+  "tinte": -16,
+  "ancho_hsl": 45
+ },
+ "fotos platos/pizza-florencia.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ],
+   "verde": [
+    6,
+    8,
+    -6
+   ]
+  },
+  "exposicion": -0.05,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 8,
+  "temp": 5,
+  "tinte": 0
+ },
+ "fotos platos/pizza-hawaiana.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -16,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 15,
+  "intensidad": 5,
+  "temp": 2,
+  "tinte": 7
+ },
+ "fotos platos/pizza-jamon-queso.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -6,
+    -10,
+    -4
+   ],
+   "rojo": [
+    -3,
+    4,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.08,
+  "luces": -17,
+  "blancos": 10,
+  "negros": -24,
+  "sombras": 6,
+  "contraste": 11,
+  "intensidad": 4,
+  "temp": -4,
+  "tinte": 2
+ },
+ "fotos platos/pizza-margarita.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -17,
+  "blancos": 10,
+  "negros": -12,
+  "sombras": 6,
+  "contraste": 15,
+  "intensidad": 5,
+  "temp": 8,
+  "tinte": 1
+ },
+ "fotos platos/pizza-modena.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -16,
+  "blancos": 10,
+  "negros": -11,
+  "sombras": 6,
+  "contraste": 14,
+  "intensidad": 4,
+  "temp": 9,
+  "tinte": 5
+ },
+ "fotos platos/pizza-palermo.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.07,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -25,
+  "sombras": 6,
+  "contraste": 13,
+  "intensidad": 17,
+  "temp": 4,
+  "tinte": 1
+ },
+ "fotos platos/pizza-peperoni.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.14,
+  "luces": -18,
+  "blancos": 10,
+  "negros": -18,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 8,
+  "temp": 8,
+  "tinte": 3
+ },
+ "fotos platos/pizza-vegetariana.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": 0.07,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 13,
+  "intensidad": 4,
+  "temp": 7,
+  "tinte": 0
+ },
+ "fotos platos/pasta-4-quesos.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    0,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.16,
+  "luces": -15,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 22,
+  "temp": -8,
+  "tinte": 2
+ },
+ "fotos platos/pasta-al-burro.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {},
+  "luces": -20,
+  "blancos": 4,
+  "negros": -17,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 11,
+  "temp": -3,
+  "tinte": 0
+ },
+ "fotos platos/pasta-alfredo.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    0,
+    -10,
+    0
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    0,
+    -8,
+    0
+   ]
+  },
+  "exposicion": -0.15,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -19,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 10,
+  "temp": -10,
+  "tinte": -2
+ },
+ "fotos platos/pasta-amatriciana.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": 0.3,
+  "luces": -17,
+  "blancos": 10,
+  "negros": -10,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -10,
+  "tinte": 0
+ },
+ "fotos platos/pasta-amore-de-la-nona.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "luces": -18,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -11,
+  "tinte": 0
+ },
+ "fotos platos/pasta-bolognesa.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.13,
+  "luces": -17,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 10,
+  "temp": 3,
+  "tinte": -1
+ },
+ "fotos platos/pasta-carbonara.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -16,
+  "blancos": 10,
+  "negros": -21,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -4,
+  "tinte": 6
+ },
+ "fotos platos/pasta-champiñones.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -19,
+  "blancos": 4,
+  "negros": -11,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 13,
+  "temp": 0,
+  "tinte": 0
+ },
+ "fotos platos/pasta-marinera.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "luces": -17,
+  "blancos": 10,
+  "negros": -17,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 5,
+  "temp": 0,
+  "tinte": -1
+ },
+ "fotos platos/pasta-napolitana.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -17,
+  "blancos": 10,
+  "negros": -18,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 5,
+  "temp": -2,
+  "tinte": 0
+ },
+ "fotos platos/pasta-pesto.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    10,
+    -4,
+    0
+   ],
+   "verde": [
+    8,
+    16,
+    4
+   ]
+  },
+  "exposicion": -0.15,
+  "luces": -17,
+  "blancos": 10,
+  "negros": -18,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 21,
+  "temp": 2,
+  "tinte": -1
+ },
+ "fotos platos/pasta-vegetales.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -26,
+  "blancos": 4,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 10,
+  "temp": 0,
+  "tinte": -1
+ },
+ "fotos platos/pasta-vegetariana.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -26,
+  "blancos": 4,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 10,
+  "temp": 0,
+  "tinte": -1
+ },
+ "fotos platos/canelon-bolognesa.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -6,
+    -10,
+    -4
+   ],
+   "rojo": [
+    -3,
+    4,
+    -6
+   ]
+  },
+  "exposicion": -0.09,
+  "luces": -21,
+  "blancos": 4,
+  "negros": -11,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -8,
+  "tinte": 2
+ },
+ "fotos platos/canelon-pollo.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.1,
+  "luces": -19,
+  "blancos": 10,
+  "negros": -25,
+  "sombras": 6,
+  "contraste": 11,
+  "intensidad": 4,
+  "temp": -2,
+  "tinte": 1
+ },
+ "fotos platos/gratinado-de-pollo.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {},
+  "luces": -19,
+  "blancos": 10,
+  "negros": -16,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 13,
+  "temp": 1,
+  "tinte": 0
+ },
+ "fotos platos/gratinado-vegetales.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.11,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 16,
+  "temp": -1,
+  "tinte": 0
+ },
+ "fotos platos/lasagna-mixta.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -16,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 15,
+  "temp": 0,
+  "tinte": 1
+ },
+ "categorias/pizzas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -17,
+  "blancos": 10,
+  "negros": -12,
+  "sombras": 6,
+  "contraste": 15,
+  "intensidad": 5,
+  "temp": 8,
+  "tinte": 1
+ },
+ "categorias/pastas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "luces": -18,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -11,
+  "tinte": 0
+ },
+ "categorias/del-horno.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -6,
+    -10,
+    -4
+   ],
+   "rojo": [
+    -3,
+    4,
+    -6
+   ]
+  },
+  "exposicion": -0.09,
+  "luces": -21,
+  "blancos": 4,
+  "negros": -11,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 4,
+  "temp": -8,
+  "tinte": 2
+ },
+ "fotos platos/agua-con-gas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.13,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -25,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 16,
+  "temp": 3,
+  "tinte": 0
+ },
+ "fotos platos/agua-sin-gas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.1,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -21,
+  "sombras": 6,
+  "contraste": 15,
+  "intensidad": 15,
+  "temp": 4,
+  "tinte": 0
+ },
+ "fotos platos/Babybeef.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    4,
+    0,
+    0
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ],
+   "magenta": [
+    12,
+    -40,
+    0
+   ],
+   "morado": [
+    0,
+    -50,
+    0
+   ]
+  },
+  "exposicion": -0.14,
+  "luces": -15,
+  "blancos": 10,
+  "negros": -25,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 15,
+  "temp": 8,
+  "tinte": -6,
+  "ancho_hsl": 45,
+  "umbral_hsl": 0.06
+ },
+ "fotos platos/brownie-con-helado.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.14,
+  "luces": -18,
+  "blancos": 10,
+  "negros": -13,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 24,
+  "temp": 1,
+  "tinte": 1
+ },
+ "fotos platos/cafe-tinto.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": 0.07,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -10,
+  "sombras": 6,
+  "contraste": 14,
+  "intensidad": 4,
+  "temp": 3,
+  "tinte": 6
+ },
+ "fotos platos/cervezas-importadas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.17,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -19,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 19,
+  "temp": 1,
+  "tinte": 2
+ },
+ "fotos platos/cervezas-nacionales.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.13,
+  "luces": -15,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 12,
+  "temp": 2,
+  "tinte": 0
+ },
+ "fotos platos/cheesecake.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.14,
+  "luces": -23,
+  "blancos": 4,
+  "negros": -9,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 16,
+  "temp": -6,
+  "tinte": 0
+ },
+ "fotos platos/copa-helado.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -18,
+  "blancos": 4,
+  "negros": -24,
+  "sombras": 6,
+  "contraste": 11,
+  "intensidad": 7,
+  "temp": -2,
+  "tinte": 2
+ },
+ "fotos platos/flan-leche.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -15,
+  "blancos": 10,
+  "negros": -20,
+  "sombras": 6,
+  "contraste": 14,
+  "intensidad": 4
+ },
+ "fotos platos/gaseosas-coca-cola.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.14,
+  "luces": -18,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 18,
+  "temp": 4,
+  "tinte": 1
+ },
+ "fotos platos/jugo-fresa-en-leche.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -16,
+  "blancos": 10,
+  "negros": -25,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 4,
+  "temp": 9,
+  "tinte": 10
+ },
+ "fotos platos/jugo-mango-en-agua.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "luces": -15,
+  "blancos": 10,
+  "negros": -18,
+  "sombras": 6,
+  "contraste": 14,
+  "intensidad": 7,
+  "temp": 0,
+  "tinte": 8
+ },
+ "fotos platos/jugo-mora-en-leche.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -18,
+  "blancos": 4,
+  "negros": -25,
+  "sombras": 6,
+  "contraste": 19,
+  "intensidad": 4,
+  "temp": 15,
+  "tinte": 10
+ },
+ "fotos platos/limonada-de-coco.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {},
+  "luces": -16,
+  "blancos": 10,
+  "negros": -25,
+  "sombras": 6,
+  "contraste": 18,
+  "intensidad": 20,
+  "temp": 11,
+  "tinte": -3
+ },
+ "fotos platos/limonada-hierba-buena.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "luces": -15,
+  "blancos": 10,
+  "negros": -17,
+  "sombras": 6,
+  "contraste": 12,
+  "intensidad": 4,
+  "temp": 6,
+  "tinte": 10
+ },
+ "fotos platos/limonada-natural.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.08,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -16,
+  "sombras": 6,
+  "contraste": 15,
+  "intensidad": 16,
+  "temp": 4,
+  "tinte": 2
+ },
+ "fotos platos/margarita-fresa.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -17,
+  "blancos": 10,
+  "negros": -21,
+  "sombras": 6,
+  "contraste": 15,
+  "intensidad": 4,
+  "temp": 2,
+  "tinte": 0
+ },
+ "fotos platos/mix-adriatico.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.15,
+  "luces": -40,
+  "blancos": 4,
+  "negros": -17,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 15,
+  "temp": 0,
+  "tinte": 0
+ },
+ "fotos platos/mix-bolonia.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.06,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -13,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 5,
+  "temp": 3,
+  "tinte": 0
+ },
+ "fotos platos/mix-lucca.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.13,
+  "luces": -17,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 19,
+  "temp": 0,
+  "tinte": 0
+ },
+ "fotos platos/mix-napoli.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -18,
+  "blancos": 4,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 6,
+  "temp": -3,
+  "tinte": 2
+ },
+ "fotos platos/mix-romano.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    4,
+    0,
+    0
+   ],
+   "magenta": [
+    12,
+    -40,
+    0
+   ],
+   "morado": [
+    0,
+    -50,
+    0
+   ]
+  },
+  "exposicion": -0.11,
+  "luces": -15,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 20,
+  "temp": 8,
+  "tinte": -6,
+  "ancho_hsl": 45,
+  "umbral_hsl": 0.06
+ },
+ "fotos platos/mix-san-remo.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.08,
+  "luces": -18,
+  "blancos": 10,
+  "negros": -13,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 21,
+  "temp": 0,
+  "tinte": 1
+ },
+ "fotos platos/mix-sicilia.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "luces": -17,
+  "blancos": 10,
+  "negros": -16,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 21,
+  "temp": -1,
+  "tinte": 0
+ },
+ "fotos platos/mix-toscana.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    4,
+    0,
+    0
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ],
+   "magenta": [
+    12,
+    -40,
+    0
+   ],
+   "morado": [
+    0,
+    -50,
+    0
+   ]
+  },
+  "exposicion": -0.08,
+  "luces": -17,
+  "blancos": 10,
+  "negros": -15,
+  "sombras": 6,
+  "contraste": 16,
+  "intensidad": 14,
+  "temp": 8,
+  "tinte": -6,
+  "ancho_hsl": 45,
+  "umbral_hsl": 0.06
+ },
+ "fotos platos/panino-parma.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.07,
+  "luces": -37,
+  "blancos": 4,
+  "negros": -18,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 9,
+  "temp": 4,
+  "tinte": 4
+ },
+ "fotos platos/pie-de-limon.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -22,
+  "blancos": 4,
+  "negros": -8,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 11,
+  "temp": -4,
+  "tinte": 10
+ },
+ "fotos platos/tiramisu.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.1,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -14,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 19,
+  "temp": 0,
+  "tinte": 0
+ },
+ "categorias/bebidas-alcoholicas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "exposicion": -0.17,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -19,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 19,
+  "temp": 1,
+  "tinte": 2
+ },
+ "categorias/bebidas.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -15,
+  "blancos": 10,
+  "negros": -9,
+  "sombras": 6,
+  "contraste": 13,
+  "intensidad": 4,
+  "temp": -9,
+  "tinte": -3
+ },
+ "categorias/cafes.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": 0.07,
+  "luces": -16,
+  "blancos": 10,
+  "negros": -10,
+  "sombras": 6,
+  "contraste": 14,
+  "intensidad": 4,
+  "temp": 3,
+  "tinte": 6
+ },
+ "categorias/cocteles.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "luces": -17,
+  "blancos": 10,
+  "negros": -21,
+  "sombras": 6,
+  "contraste": 15,
+  "intensidad": 4,
+  "temp": 2,
+  "tinte": 0
+ },
+ "categorias/mixtos.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ],
+   "amarillo": [
+    -6,
+    -12,
+    0
+   ]
+  },
+  "luces": -17,
+  "blancos": 10,
+  "negros": -16,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 21,
+  "temp": -1,
+  "tinte": 0
+ },
+ "categorias/postres.jpeg": {
+  "textura": 12,
+  "claridad": 8,
+  "vineta": -8,
+  "hsl": {
+   "naranja": [
+    -8,
+    0,
+    -6
+   ],
+   "rojo": [
+    -3,
+    6,
+    -6
+   ]
+  },
+  "exposicion": -0.14,
+  "luces": -23,
+  "blancos": 4,
+  "negros": -9,
+  "sombras": 6,
+  "contraste": 10,
+  "intensidad": 16,
+  "temp": -6,
+  "tinte": 0
+ }
+}
